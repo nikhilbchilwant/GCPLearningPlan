@@ -1,0 +1,89 @@
+--- Page 1 ---
+Core Infrastructure
+Module 0
+On-demand course
+March 2022
+
+--- Page 2 ---
+Welcome to the 
+Core Infrastructure course
+course.
+
+--- Page 4 ---
+Compute
+Storage
+Big Data
+Machine 
+Learning
+Application 
+Services
+●
+Compute
+●
+Storage
+●
+Big data
+●
+Machine learning and
+●
+Application services for web, mobile, analytics, and back-end solutions.
+
+--- Page 5 ---
+Videos
+Quizzes
+Hands-on labs
+Through a combination of videos, quizzes, and hands-on labs, you’ll learn the value of
+
+--- Page 6 ---
+Solutions Developers
+Systems Ops professionals
+Solution Architects
+Business decision makers
+The intended target audience of today’s course consists of:
+●
+solutions developers,
+●
+systems operations professionals, and
+●
+solution architects planning to deploy applications and create application
+
+--- Page 7 ---
+While you should all be happy to hear that we’ll be ﬁnding out about services and
+
+--- Page 8 ---
+As a fundamentals level course, some 
+content will be geared towards learners 
+who are entirely new to cloud technologies
+as a ‘fundamentals’ level course, some content will be geared towards learners who 
+are entirely new to cloud technologies.
+
+--- Page 9 ---
+No prerequisites
+Application development
+Linux operating systems
+Systems operations
+Helpful to be familiar with
+Data analytics/machine learning
+The course has no prerequisites, although it’s helpful to be familiar with application 
+development, Linux operating systems, systems operations, and data 
+analytics/machine learning to best understand the technologies covered.
+
+--- Page 10 ---
+Identify the purpose and value of Google 
+Cloud products and services
+Choose among and use application 
+storage options
+Describe ways in which customers have 
+There are ﬁve key learning objectives that we’re hoping to achieve. By the end of this 
+course you should be able to: 
+1.
+2.
+Choose among and use application deployment environments on Google 
+Cloud: App Engine, Google Kubernetes Engine, and Compute Engine.
+3.
+SQL, Cloud Bigtable, and Firestore. 
+4.
+5.
+
+--- Page 11 ---
+OK, all set? Let’s begin!

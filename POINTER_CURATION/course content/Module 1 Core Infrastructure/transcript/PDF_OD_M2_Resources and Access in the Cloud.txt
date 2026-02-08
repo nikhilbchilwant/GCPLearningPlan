@@ -1,0 +1,954 @@
+--- Page 1 ---
+Core Infrastructure
+Module 2
+On-demand course
+March 2022
+
+--- Page 2 ---
+Organization node
+Resources
+Project
+Project
+Folder
+
+--- Page 3 ---
+Organization node
+Folder
+Project
+Project
+Level 04
+Resources
+Level 03
+Level 02
+Level 01
+up they are: 
+●
+Resources
+●
+Projects
+●
+Folders
+●
+And an organization node.
+
+--- Page 4 ---
+Organization node
+Folder
+Project
+Project
+Level 01
+Resources
+Level 02
+Level 03
+Level 04
+At the ﬁrst level are resources. These represent virtual machines, Cloud Storage
+
+--- Page 5 ---
+Organization node
+Folder
+Project
+Project
+Level 02
+Resources
+Level 01
+Level 03
+Level 04
+Resources are organized into projects, which sit on the second level.
+
+--- Page 6 ---
+Organization node
+Folder
+Project
+Project
+Level 03
+Level 01
+Level 02
+Level 04
+Resources
+Projects can be organized into folders, or even subfolders. These sit at the third level.
+
+--- Page 7 ---
+Organization node
+Folder
+Project
+Project
+Level 04
+Level 01
+Level 02
+Level 03
+Resources
+And then at the top level is an organization node, which encompasses all the projects, 
+folders, and resources in your organization.
+
+--- Page 8 ---
+The resource hierarchy directly
+relates to how policies are managed
+It’s important to understand this resource hierarchy because it directly relates to how
+
+--- Page 9 ---
+Organization node
+Folder
+Project
+Project
+Resources
+Add Policy
+Policies can be deﬁned at the project,
+
+--- Page 10 ---
+Organization node
+Folder
+Project
+Project
+Resources
+Add Policy
+folder,
+
+--- Page 11 ---
+Organization node
+Folder
+Project
+Project
+Resources
+Add Policy
+and organization node levels.
+
+--- Page 12 ---
+Organization node
+Folder
+Project
+Project
+Resources
+Add Policy
+
+--- Page 13 ---
+Organization node
+Folder
+Project
+Project
+Resources
+Add Policy
+Policies are also inherited downward. This means that if you apply a policy to a folder, 
+it will also apply to all of the projects within that folder.
+
+--- Page 14 ---
+Organization node
+Folder
+Project
+Project
+Resources
+Level 02
+Let’s take a look at the second level of the resource hierarchy, projects, in a little more 
+detail.
+
+--- Page 15 ---
+Organization node
+Folder
+Project
+Project
+Resources
+●
+managing APIs,
+●
+enabling billing,
+●
+adding and removing collaborators,
+●
+and enabling other Google services.
+
+--- Page 16 ---
+Projects are separate entities 
+under the Organization node
+Folder
+Project
+Project
+Resources
+Organization node
+Each project is a separate entity under the organization node,
+
+--- Page 17 ---
+Projects hold resources, each of 
+which belongs to just one Project
+Projects are separate entities 
+under the Organization node
+Organization node
+Folder
+Project
+Project
+Resources
+and each resource belongs to exactly one project.
+
+--- Page 18 ---
+Projects can have different 
+owners and users
+Projects hold resources, each of 
+which belongs to just one Project
+Projects are separate entities 
+under the Organization node
+Organization node
+Folder
+Project
+Project
+Resources
+ Projects can have different owners and users
+
+--- Page 19 ---
+Projects can have different 
+owners and users
+Projects hold resources, each of 
+which belongs to just one Project
+Projects are billed and managed 
+separately
+Projects are separate entities 
+under the Organization node
+Organization node
+Folder
+Project
+Project
+Resources
+ because they’re billed and managed separately.
+
+--- Page 20 ---
+Project ID
+Project name
+Project number
+name, and a project number.
+
+--- Page 21 ---
+Globally unique
+Project ID
+Project name
+Project number
+but mutable during creation
+Immutable after creation
+Need not be unique
+Chosen by you
+Mutable
+Globally unique
+Assigned by 
+Immutable
+●
+The project ID is a globally unique identiﬁer assigned by Google that can’t be 
+changed after creation. They’re what we refer to as being immutable. Project 
+to work with. 
+●
+Project names, however, are user-created. They don’t have to be unique and 
+they can be changed at any time, so they are not immutable.
+●
+to know that these Google-generated numbers exist, but we won’t explore 
+keep track of resources.
+
+--- Page 22 ---
+Create new projects
+Gather a list of projects 
+Update existing projects
+Delete projects
+Recover previously deleted projects
+Access through RPC API and REST API
+Resource 
+Manager Tool
+manage projects.
+It’s an API that can gather a list of all the projects associated with an account, create 
+new projects, update existing projects, and delete projects. It can even recover 
+projects that were previously deleted, and can be accessed through the RPC API and 
+the REST API.
+
+--- Page 23 ---
+Organization node
+Folder
+Project
+Project
+Resources
+Level 03
+
+--- Page 24 ---
+Folders let you assign policies to resources 
+at a level of granularity you choose
+Folders let you assign policies to resources at a level of granularity you choose.
+
+--- Page 25 ---
+Organization node
+Folder
+Project
+Project
+Resources
+Add Policy
+The resources in a folder inherit policies and permissions assigned to that folder.
+
+--- Page 26 ---
+Organization node
+Folder
+Project
+Project
+Resources
+Folder
+A folder can contain projects, other folders, or a combination of both.
+
+--- Page 27 ---
+Use folders to group projects 
+under an organization in a hierarchy
+You can use folders to group projects under an organization in a hierarchy.
+
+--- Page 28 ---
+Organization node
+Finance
+Legal
+HR
+Resources
+Resources
+Resources
+Folder 02
+Folder 01
+Folder03
+For example, your organization might contain multiple departments, each with its own 
+Folders allow you to group these resources on a per-department basis.
+Folders also give teams the ability to delegate administrative rights so that they can 
+work independently.
+
+--- Page 29 ---
+Organization node
+Folder
+Project
+Project
+Resources
+Add Policy
+As previously mentioned, the resources in a folder inherit policies and permissions 
+from that folder.
+
+--- Page 30 ---
+Organization node
+Project
+Project
+Resources
+For example, if you have two different projects that are administered by the same 
+team,
+
+--- Page 31 ---
+Organization node
+Project
+Project
+Resources
+Folder
+Policy
+ you can put policies into a common folder so they have the same permissions.
+
+--- Page 32 ---
+Organization node
+Resources
+Project
+Project
+Folder
+Copy 01
+Copy 02
+Doing it the other way--putting duplicate copies of those policies on both 
+projects–could be tedious and error-prone.
+
+--- Page 33 ---
+Organization node
+Resources
+Project
+Project
+Folder
+Copy 01
+Copy 02
+If you needed to change permissions on both resources, you would now have to do 
+that
+
+--- Page 34 ---
+Organization node
+Resources
+Project
+Project
+Folder
+Copy 01
+Copy 02
+ in two places instead of just one.
+
+--- Page 35 ---
+Organization node
+Resources
+Project
+Project
+Folder
+To use folders, you must have an organization node, which is the very topmost 
+Everything else attached to that account goes under this node, which includes folders, 
+projects, and other resources.
+
+--- Page 36 ---
+Organization node
+Org. policy 
+administrator
+Project 
+creator
+There are some special roles associated with this top-level organization node.
+For example, you can designate an organization policy administrator so that only 
+people with privilege can change policies.
+You can also assign a project creator role, which is a great way to control who can 
+create projects and, therefore, who can spend money.
+
+--- Page 37 ---
+Organization node
+Projects will automatically 
+belong to your organization node
+Google Workspace customer
+Use Cloud Identity to create 
+organization node
+Non-Google Workspace customer
+How a new organization node is created depends on whether your company is also a 
+Google Workspace customer.
+your organization node.
+Otherwise, you can use Cloud Identity, Google’s identity, access, application, and 
+endpoint management platform, to generate one.
+
+--- Page 38 ---
+Project
+Project
+Project
+New Organization node
+Once created, a new organization node will let anyone in the domain create projects 
+and billing accounts, just as they could before.
+
+--- Page 39 ---
+Project
+Project
+Project
+New Organization node
+Folder
+Folder
+folders underneath it
+
+--- Page 40 ---
+Project
+Project
+Project
+Folder
+New Organization node
+Folder
+and put projects into it. Both folders and projects are considered to be “children” of 
+the organization node.
+
+--- Page 41 ---
+Organization node
+Folder
+Project
+Project
+Resources
+Folder
+When an organization node contains lots of folders, projects, and resources, a 
+workforce
+
+--- Page 42 ---
+Organization node
+Folder
+Project
+Project
+Resources
+Folder
+Policy 02
+Policy 01
+Policy 03
+might need to restrict who has access to what.
+
+--- Page 43 ---
+IAM
+Identity and Access Management
+To help with this task, administrators can use Identity and Access Management, or 
+IAM.
+
+--- Page 44 ---
+Administrators can apply policies that define 
+who can do what on which resources
+With IAM, administrators can apply policies that deﬁne who can do what and on which 
+resources.
+
+--- Page 45 ---
+principle@who.com
+The “who” part of an IAM policy can be: 
+●
+a Google account, 
+●
+a Google group, 
+●
+a service account, or 
+●
+a Cloud Identity domain.
+A “who” is also called a “principal.” Each principle has its own identiﬁer, usually an 
+email address.
+
+--- Page 46 ---
+Role
+The “can do what” part of an IAM policy is deﬁned by a role. An IAM role is a 
+collection of permissions. When you grant a role to a principal, you grant all the 
+permissions that the role contains.
+
+--- Page 47 ---
+Project
+Virtual machine
+Role
+For example, to manage virtual machine instances in a project, you must be able to
+
+--- Page 48 ---
+Project
+Role
+create, delete, start, stop and change virtual machines. So these permissions are
+
+--- Page 49 ---
+Project
+Role
+grouped into a role to make them easier to understand and easier to manage.
+
+--- Page 50 ---
+Organization node
+Folder
+Project
+Project
+Resources
+When a principal
+
+--- Page 51 ---
+Organization node
+Folder
+Project
+Project
+Resources
+Role
+is given a role on a speciﬁc element of the resource hierarchy, the resulting policy
+
+--- Page 52 ---
+Organization node
+Folder
+Project
+Project
+Resources
+Role
+applies to both the chosen element and all the elements below it in the hierarchy.
+
+--- Page 53 ---
+Organization node
+Resources
+Project
+Project
+Resources
+Folder
+You can deﬁne deny rules that prevent certain principals from using certain 
+permissions, regardless of the roles they're granted.
+This is because IAM always checks relevant deny policies before checking relevant 
+allow policies.
+Deny policies, like allow policies, are inherited through the resource hierarchy.
+
+--- Page 54 ---
+Basic 
+IAM role
+Predefined 
+IAM role
+Custom 
+IAM role
+There are three kinds of roles in IAM: basic, predeﬁned, and custom.
+
+--- Page 55 ---
+Basic 
+IAM role
+Predefined 
+IAM role
+Custom 
+IAM role
+The ﬁrst role type is basic. Basic roles are quite broad in scope. When applied to a
+
+--- Page 56 ---
+Owner
+Editor
+Viewer
+Billing Admin
+Basic 
+IAM role
+Basic roles include owner, editor, viewer, and billing administrator. Let’s look at these 
+basic roles in a bit more detail.
+
+--- Page 57 ---
+Owner
+Editor
+Viewer
+Billing Admin
+Basic 
+IAM role
+Project viewers can access resources but can’t make changes.
+Project editors can access and make changes to a resource.
+And project owners can also access and make changes to a resource. In addition, 
+project owners can manage the associated roles and permissions and set up billing.
+Often companies want someone to control the billing for a project but not be able to 
+change the resources in the project. This is possible through a billing administrator 
+role.
+
+--- Page 58 ---
+If several people are working together on
+a project that contains sensitive data,
+basic roles are probably too broad
+A word of caution: If several people are working together on a project that contains 
+sensitive data, basic roles are probably too broad.
+Fortunately, IAM provides other ways to assign permissions that are more speciﬁcally 
+tailored to meet the needs of typical job roles.
+
+--- Page 59 ---
+Basic 
+IAM role
+Custom 
+IAM role
+Predefined 
+IAM role
+This brings us to the second type of role, predeﬁned roles.
+where those roles can be applied.
+
+--- Page 60 ---
+instance_a
+instance_b
+Organization node
+Folder
+Project
+Project
+Compute Engine
+machines as a service.
+
+--- Page 61 ---
+Predefined actions:
+compute.instances.delete
+compute.instances.get
+compute.instances.list
+compute.instances.setMachineType
+compute.instances.start
+compute.instances.stop
+Instance
+Admin Role
+Organization node
+Folder
+Project
+instance_a
+instance_b
+Compute Engine
+Project
+Predefined Role
+With Compute Engine, you can apply speciﬁc predeﬁned roles—such as 
+“instanceAdmin”—to Compute Engine resources in a given project, a given folder, or an 
+entire organization.
+This then allows whoever has these roles to perform a speciﬁc set of predeﬁned 
+actions.
+
+--- Page 62 ---
+Basic 
+IAM role
+Custom 
+IAM role
+Predefined 
+IAM role
+But what if you need to assign a role that has even more speciﬁc permissions? That’s 
+when you’d use a custom role.
+
+--- Page 63 ---
+Organization node
+Folder
+Project
+instance_a
+instance_b
+Compute Engine
+Project
+Least privilege model
+Many companies use a “least-privilege” model in which each person in your 
+organization is given the minimal amount of privilege needed to do their job.
+
+--- Page 64 ---
+Custom Role
+Instance
+Operator
+Organization node
+Folder
+Project
+instance_a
+instance_b
+Compute Engine
+Project
+So, for example, maybe you want to deﬁne an “instanceOperator” role to allow
+
+--- Page 65 ---
+Predefined actions:
+compute.instances.get
+compute.instances.list
+compute.instances.start
+compute.instances.stop
+Custom Role
+Instance
+Operator
+Organization node
+Folder
+Project
+instance_a
+instance_b
+Compute Engine
+Project
+some users to stop and start Compute Engine virtual machines, but not reconﬁgure 
+them. Custom roles will allow you to deﬁne those exact permissions.
+
+--- Page 66 ---
+Custom
+IAM role
+You will need to manage the permissions 
+that define the custom role you have created
+Custom roles can only be applied to either 
+the project level or organization level
+Before you start creating custom roles, please note two important details.
+●
+First, you’ll need to manage the permissions that deﬁne the custom role you’ve 
+created. Because of this, some organizations decide they’d rather use the 
+predeﬁned roles. 
+●
+And second, custom roles can only be applied to either the project level or 
+organization level. They can’t be applied to the folder level.
+
+--- Page 67 ---
+What if you want to give permissions
+to a Compute Engine virtual machine,
+rather than to a person?
+What if you want to give permissions to a Compute Engine virtual machine, rather 
+than to a person? Well, that’s what service accounts are for.
+
+--- Page 68 ---
+Virtual machine
+Let’s say you have an application running in a virtual machine that needs
+
+--- Page 69 ---
+Virtual machine
+Cloud storage
+to store data in Cloud Storage, but you don’t want anyone on the internet to have 
+access to that data–just that particular virtual machine.
+
+--- Page 70 ---
+Virtual machine
+Service account
+Cloud storage
+You can create a service account to authenticate that VM to Cloud Storage.
+
+--- Page 71 ---
+Service 
+account
+Use cryptographic keys 
+Named with an email address
+Service accounts are named with an email address, but instead of passwords they 
+use cryptographic keys to access resources.
+
+--- Page 72 ---
+Instance
+Admin Role
+instance_b
+Compute Engine
+Service 
+account
+instance_a
+So, if a service account has been granted Compute Engine’s Instance Admin role, this 
+would allow an application running in a VM with that service account to create, 
+modify, and delete other VMs.
+
+--- Page 73 ---
+Service accounts do need to be managed
+Service accounts do need to be managed.
+
+--- Page 74 ---
+Alice
+Service account
+Bob
+Service account
+For example, maybe Alice needs to manage which Google accounts can act as service 
+accounts, while Bob just needs to be able to view a list of service accounts.
+
+--- Page 75 ---
+Alice
+Service account
+Bob
+Service account
+IAM policy
+IAM policy
+Fortunately, in addition to being an identity, a service account is also a resource, so it 
+can have IAM policies of its own attached to it.
+
+--- Page 76 ---
+Alice
+Service account
+Bob
+Service account
+Editor
+Viewer
+This means that Alice can have the editor role on a service account, and Bob can have 
+the viewer role.
+
+--- Page 77 ---
+Gmail account
+Google Groups
+collaborate with teammates who are in similar roles. Although this approach is easy 
+to start with, it can
+
+--- Page 78 ---
+Gmail account
+Google Groups
+present challenges later because the team’s identities are not centrally managed. This 
+can be problematic if, for example,
+
+--- Page 79 ---
+Gmail account
+Google Groups
+someone leaves the organization.
+
+--- Page 80 ---
+With this setup, there’s no easy 
+way to immediately remove a user’s 
+access to the team’s cloud resources
+With this setup, there’s no easy way to immediately remove a user’s access to the 
+team’s cloud resources.
+
+--- Page 81 ---
+With Cloud Identity, organizations 
+can define policies and manage their 
+users and groups using the Google 
+Admin console
+With a tool called Cloud Identity, organizations can deﬁne policies and manage their 
+users and groups using the Google Admin console.
+
+--- Page 82 ---
+Cloud Identity
+Log in and manage resources using the same 
+credentials used in existing Active Directory or 
+LDAP systems
+Google Admin console can be used to disable 
+user accounts and remove them from groups 
+when they leave
+Available in free and premium editions
+Already available to Google Workspace 
+customers in the Google Admin console
+●
+usernames and passwords they already use in existing Active Directory or 
+LDAP systems.
+●
+Using Cloud Identity also means that when someone leaves an organization, 
+an administrator can use the Google Admin console to disable their account 
+and remove them from groups.
+●
+Cloud Identity is available in a free edition and also in a premium edition that 
+provides capabilities to manage mobile devices.
+●
+this functionality is already available to you in the Google Admin console.
+
+--- Page 83 ---
+Cloud SDK and 
+Cloud Shell
+APIs
+Mobile App
+●
+●
+the Cloud SDK and Cloud Shell,
+●
+the APIs,
+●
+Let’s explore each of those now.
+
+--- Page 84 ---
+Cloud SDK and 
+Cloud Shell
+APIs
+Mobile App
+
+--- Page 85 ---
+Simple web-based graphical user interface
+Easily find resources, check their health, 
+have full management control over them, 
+and set budgets
+Provides a search facility to quickly find 
+resources and connect to instances 
+via SSH in the browser
+Graphical User Interface, GUI, that helps you deploy, scale, and diagnose production 
+issues in a simple web-based interface.
+have full management control over them, and set budgets to control how much you 
+spend on them.
+connect to instances via SSH in the browser.
+
+--- Page 86 ---
+Cloud SDK and 
+Cloud Shell
+APIs
+Mobile App
+Second is through the Cloud SDK and Cloud Shell.
+
+--- Page 87 ---
+Set of tools to manage resources and 
+products and services
+gcloud storage - Provides access to Cloud 
+Storage from the command line
+bq - A command-line tool for BigQuery
+The Cloud SDK is a set of tools that you can use to manage resources and 
+gcloud storage, which lets you access Cloud Storage from the command line, and bq, 
+a command-line tool for BigQuery.
+When installed, all of the tools within the Cloud SDK are located under the bin 
+directory.
+
+--- Page 88 ---
+Provides command-line access to cloud 
+resources directly from a browser
+Debian-based virtual machine with a persistent 
+5-GB home directory
+The Cloud SDK gcloud command and 
+other utilities are always installed, available, 
+up to date, and fully authenticated
+Cloud Shell provides command-line access to cloud resources directly from a 
+browser. 
+Cloud Shell is a Debian-based virtual machine with a persistent 5 gigabyte home 
+With Cloud Shell, the Cloud SDK gcloud command and other utilities are always 
+installed, available, up to date, and fully authenticated.
+
+--- Page 89 ---
+Mobile App
+Cloud SDK and 
+Cloud Shell
+APIs
+or APIs.
+
+--- Page 90 ---
+code to be written to control them
+The Google APIs Explorer shows what APIs 
+are available, and in what versions
+Google provides Cloud Client and Google API 
+Client libraries. 
+Languages currently represented: Java, 
+Python, PHP, C#, Go, Node.js, Ruby and C++
+them. 
+which APIs are available, and in which versions. You can try these APIs interactively, 
+even those that require user authentication. 
+Suppose you’ve explored an API, and you’re ready to build an application that uses it. 
+Do you have to start coding from scratch? No. Google provides Cloud Client libraries 
+and Google API Client libraries in many popular languages to take a lot of the drudgery 
+Languages currently represented in these libraries are Java, Python, PHP, C#, Go, 
+Node.js, Ruby, and C++.
+
+--- Page 91 ---
+Cloud SDK and 
+Cloud Shell
+APIs
+Mobile App
+Cloud console Mobile App, which can be used
+
+--- Page 92 ---
+Start, stop, and use SSH to connect into 
+Compute Engine instances, and see logs
+Stop and start Cloud SQL instances
+Administer applications deployed on 
+App Engine
+Up-to-date billing information for projects 
+and alerts for those going over budget
+Customizable graphs showing key metrics
+Alerts and incident management
+to start, stop, and use SSH to connect to Compute Engine instances and see logs 
+from each instance.
+It also lets you stop and start Cloud SQL instances. 
+Additionally, you can administer applications deployed on App Engine by viewing 
+errors, rolling back deployments, and changing traﬃc splitting.
+projects and billing alerts for projects that are going over budget.
+You can set up customizable graphs showing key metrics such as CPU usage, 
+network usage, requests per second, and server errors.
+The mobile app also offers alerts and incident management.
+
+--- Page 93 ---
+cloud.google.com/console-app
+cloud.google.com/console-app.

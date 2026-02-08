@@ -1,0 +1,16 @@
+--- Page 1 ---
+Core Infrastructure
+Course Resources
+____
+Access the following PDF documents to view the lecture content for this course.
+Note that documentation and resource links referenced in the videos can be accessed in
+these documents.
+Module 0: Course Introduction
+Module 2: Resources and Access in the Cloud
+Module 3: Virtual Machines and Networks in the Cloud
+Module 4: Storage in the Cloud
+Module 5: Containers in the Cloud
+Module 6: Applications in the Cloud
+Module 7: Developing and Deploying in the Cloud
+Module 8: Logging and Monitoring in the Cloud
+Module 9: Course Summary

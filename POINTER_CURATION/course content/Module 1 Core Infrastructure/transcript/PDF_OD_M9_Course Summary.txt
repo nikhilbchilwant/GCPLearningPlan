@@ -1,0 +1,188 @@
+--- Page 1 ---
+Core Infrastructure
+Module 9
+On-demand course
+March 2022
+
+--- Page 2 ---
+Before you go, let’s take a few minutes to review what we’ve covered.
+
+--- Page 3 ---
+Module 01
+Managed infrastructure and services with IaaS and PaaS
+Security throughout the infrastructure
+Open source
+Pricing structure and billing tools
+Speciﬁcally, you explored:
+●
+The concept of managed infrastructure and managed services, through IaaS, 
+or infrastructure as a service, and PaaS, or platform as a service.
+●
+●
+●
+How Google publishes key elements of technology using open source 
+licenses.
+●
+●
+
+--- Page 4 ---
+Module 02
+● Resources 
+● Projects 
+● Folders 
+● Organization node
+Policies
+Identity and Access Management (IAM)
+● Cloud SDK and Cloud Shell
+● APIs
+up of four levels: resources, projects, folders, and an organization node.
+You also learned about:
+●
+Deﬁning policies and their downward inheritance.
+●
+When to use Identity and Access Management, or IAM,
+●
+Cloud console Mobile App.
+
+--- Page 5 ---
+Module 03
+Google Compute Engine
+Virtual private cloud (VPC)
+Compute Engine’s Autoscaling feature
+Google Virtual Private Cloud compatibility features: 
+routing tables, firewalls, VPC peering, shared VPC
+Cloud Load Balancing
+In module 3, you explored how Compute Engine works, with a focus on virtual 
+machines and virtual networking.
+You were introduced to:
+●
+The VPC, or virtual private cloud.
+●
+Compute Engine’s Autoscaling feature.
+●
+And important Google Virtual Private Cloud compatibility features, like routing 
+tables, ﬁrewalls, VPC peering and shared VPC, all of which result in the need 
+for less network management.
+●
+You also explored Cloud Load Balancing, a fully distributed, software-deﬁned, 
+managed service for all your traﬃc. 
+●
+Finally, you compared how on-premises or other-cloud networks can be 
+interconnected with a Google VPC.
+
+--- Page 6 ---
+Module 04
+● Cloud Storage
+● Cloud Bigtable
+● Cloud SQL
+● Cloud Spanner
+● Firestore
+Four Cloud Storage classes
+● Standard
+● Nearline
+● Coldline
+● Archive
+Cloud Bigtable, Cloud SQL, Cloud Spanner, and Firestore.
+You also examined the four storage classes that make up Cloud Storage:
+●
+Standard Storage, which is used for frequently accessed hot data, 
+●
+Nearline Storage and Coldline Storage, which are used for less-frequently 
+accessed cool data, 
+●
+and Archive Storage.
+
+--- Page 7 ---
+Module 05
+Containers
+Kubernetes
+Google Kubernetes Engine (GKE)
+Anthos
+In module 5, you learned about containers, which are invisible boxes around your code 
+and its dependencies.
+You were introduced to three container-based products: 
+●
+Kubernetes, an open-source platform for managing containerized workloads 
+and services.
+●
+Google Kubernetes Engine (GKE), a Google-hosted managed Kubernetes 
+service in the cloud. 
+●
+And Anthos, Google’s answer to modern hybrid and multi-cloud distributed 
+systems and services management.
+
+--- Page 8 ---
+Module 06
+Developing applications in the cloud
+Google App Engine: 
+● Standard environment 
+● Flexible environment
+API management tools: 
+● Cloud Endpoints 
+● API Gateway 
+● Apigee API Management
+Cloud Run
+In module 6, the focus was on developing applications in the cloud.
+You explored:
+●
+App Engine, a fully managed, serverless platform for developing and hosting 
+web applications at scale, and the two of App Engine environments: standard 
+and ﬂexible.
+●
+Gateway, and Apigee API Management.
+●
+And Cloud Run, a managed compute platform that lets you run stateless 
+containers via web requests or Pub/Sub events.
+
+--- Page 9 ---
+Module 07
+Developing and deploying in the cloud
+Cloud Source Repositories
+Cloud Functions
+Terraform
+The focus for module 7 was developing and deploying in the cloud.
+You learned about:
+●
+Cloud Source Repositories, which are full-featured Git repositories hosted on 
+●
+Cloud Functions, a lightweight, event-based, asynchronous compute solution 
+to create single-purpose functions.
+●
+And Terraform, which lets you use a template to write the speciﬁcations for 
+your application environment in the same way you’d write a conﬁguration ﬁle.
+
+--- Page 10 ---
+Module 08
+Four golden signals: 
+● Latency 
+● Traffic 
+● Saturation
+● Errors
+Service Level Indicators (SLIs), Service Level Objectives 
+(SLOs), and Service Level Agreements (SLAs)
+Integrated observability tools
+●
+The “Four Golden Signals” that measure a system’s performance and 
+reliability: latency, traﬃc, saturation, and errors.
+●
+Service level indicators (SLIs), service level objectives (SLOs), and service 
+level agreements (SLAs), which are all types of targets set for a system’s Four 
+Golden Signal metrics. 
+●
+And ﬁnally, Google’s integrated observability tools, which include Cloud 
+Monitoring, Cloud Logging, Error Reporting, Cloud Trace, and Cloud Proﬁler.
+
+--- Page 11 ---
+cloud.google.com/training
+For more training and hands-on practice, explore the different learning paths available 
+at cloud.google.com/training.
+
+--- Page 12 ---
+cloud.google.com/certification
+And if you’re interested in validating your expertise and showcasing your ability to 
+cloud.google.com/certiﬁcation.
+
+--- Page 13 ---
+Thank you
+Thanks for completing this course. 
+We’ll see you next time!

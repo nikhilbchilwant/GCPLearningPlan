@@ -1,0 +1,151 @@
+--- Page 1 ---
+Core Infrastructure
+Module 7
+On-demand course
+March 2022
+
+--- Page 2 ---
+Deploy
+Develop
+the cloud,
+
+--- Page 3 ---
+Develop
+Cloud Source Repositories
+Cloud Functions
+Terraform
+which includes Cloud Source Repositories, Cloud Functions, and Terraform.
+
+--- Page 4 ---
+Deploy
+Develop
+After that, we’ll look at deployment with infrastructure as code.
+Let’s begin by looking at development in the cloud.
+
+--- Page 5 ---
+Store
+Version
+Manage
+Git repositories
+Run their own Git instances
+Use a hosted-Git provider
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+source code trees. That means they either run their own Git instances, which is a 
+great option if total control is required, or they use a hosted-Git provider, which means 
+less work if total control isn’t required.
+But what if there were a third option, where you could keep code private to a Google 
+Cloud project and use IAM permissions to protect it, but not have to maintain the Git 
+instance yourself?
+
+--- Page 6 ---
+Git repositories
+App Engine
+Compute Engine
+Cloud Source Repositories
+Well, that third option is available with Cloud Source Repositories.
+Cloud Source Repositories provides full-featured Git repositories hosted on Google 
+Cloud that support the collaborative development of any application or service, 
+including those that run on App Engine and Compute Engine.
+
+--- Page 7 ---
+BitBucket
+GitHub
+Diagnostics 
+tools
+Error Reporting
+ Debugger
+Examples:
+With Cloud Source Repositories, you can have any number of private Git repositories. 
+This allows code associated with a cloud project to be organized the way you choose. 
+use the code from Git repositories to track down issues to speciﬁc errors in deployed 
+code without slowing down your users.
+If your code is already in GitHub or BitBucket repositories, it can be migrated into your 
+cloud project and used just like any other repository, including browsing and 
+diagnostics.
+
+--- Page 8 ---
+Many applications contain event-driven parts. For example, maybe you have an 
+application that lets users upload images.
+
+--- Page 9 ---
+Compute
+Convert format
+Convert thumbnail size
+Store new files
+Integrated function
+When that event takes place, the image might need to be processed in a few different 
+ways, converting a thumbnail into different sizes, and storing each new ﬁle in a 
+repository. You could integrate this function into your application, but then you’d have 
+to provide compute resources for it–whether it happens once a millisecond or once a 
+day.
+
+--- Page 10 ---
+Cloud Functions
+With Cloud Functions, you could write a single-purpose function that completes the 
+necessary image manipulations and then arrange for it to automatically run whenever 
+a new image is uploaded.
+
+--- Page 11 ---
+Lightweight, event-based, asynchronous compute solution
+Allows you to create small, single-purpose functions that respond to cloud 
+events without the need to manage a server or a runtime environment 
+Use these functions to construct applications from bite-sized business logic 
+and connect and extend cloud services
+Billed to the nearest 100 milliseconds, and only while your code is running
+Supports writing source code in a number of programming languages, 
+including Node.js, Python, Go, Java, .Net Core, Ruby, and PHP
+Events from Cloud Storage and Pub/Sub can trigger Cloud Functions 
+asynchronously, or use HTTP invocation for synchronous execution
+Cloud Functions
+Cloud Functions is a lightweight, event-based, asynchronous compute solution that 
+allows you to create small, single-purpose functions that respond to cloud events, 
+without the need to manage a server or a runtime environment. You can use these 
+functions to construct application workﬂows from individual business logic tasks.
+You can also use Cloud Functions to connect and extend cloud services.
+You’re billed to the nearest 100 milliseconds, but only while your code is running.
+Cloud Functions supports writing source code in a number of programming 
+languages. These include Node.js, Python, Go, Java, .Net Core, Ruby, and PHP.
+For more information about the supported speciﬁc versions, refer to the runtimes 
+documentation.
+Events from Cloud Storage and Pub/Sub can trigger Cloud Functions asynchronously, 
+or you can use HTTP invocation for synchronous execution.
+
+--- Page 12 ---
+compute network and storage resources and then keeping track of their 
+conﬁgurations. This process can be done manually by writing the commands you 
+need to set up your environment the way you want.
+
+--- Page 13 ---
+Updating commands if you want 
+to change the environment
+Writing new commands if you 
+want to clone an environment
+However, this is labor-intensive and requires updating commands if you want to 
+change the environment or manually writing new commands if you want to clone an 
+environment.
+
+--- Page 14 ---
+Template
+Terraform
+It’s more eﬃcient to use a template. Using a template allows you to write the 
+speciﬁcations for your application environment in the same way you’d write a 
+conﬁguration ﬁle, but your template can then be deployed in a scaled environment to 
+quickly create as many identical application environments as needed. This can be 
+done with Terraform.
+
+--- Page 15 ---
+Create a template file using HashiCorp Configuration Language (HCL) that 
+describes what the components of the environment should look like.
+Terraform uses that template to determine the actions needed to create the 
+environment your template describes.
+Use Terraform to update the environment to match the change.
+Store and version-control Terraform templates in Cloud Source Repositories.
+Terraform
+To use Terraform, you create a template ﬁle, using HashiCorp Conﬁguration Language 
+(HCL), that describes what you want the components of your environment to look like. 
+Terraform then uses that template to determine the actions needed to create the 
+environment your template describes.
+If you need to change the environment, you can edit your template and then use 
+Terraform to update the environment to match the change.
+You can store and version-control your Terraform templates in Cloud Source 
+Repositories.

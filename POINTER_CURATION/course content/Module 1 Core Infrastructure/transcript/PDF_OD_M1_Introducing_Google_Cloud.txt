@@ -1,0 +1,711 @@
+--- Page 1 ---
+Core Infrastructure
+Module 1
+On-demand course
+March 2022
+
+--- Page 2 ---
+Cloud computing
+Let’s start at the beginning with an overview of cloud computing.
+
+--- Page 3 ---
+What is the cloud?
+The cloud is a hot topic these days, but what exactly is it?
+
+--- Page 4 ---
+US National Institute of 
+Standards and Technology
+Cloud computing
+The US National Institute of Standards and Technology created the term cloud 
+computing, although there is nothing US-speciﬁc about it.
+
+--- Page 5 ---
+Cloud computing is a way of using 
+information technology (IT) that 
+has these five equally important traits
+Cloud computing is a way of using information technology (IT) that has these ﬁve 
+equally important traits.
+
+--- Page 6 ---
+Customers get computing resources that 
+are on-demand and self-service
+Customers get access to those resources 
+over the internet, from anywhere
+The provider of those resources allocates 
+them to users out of that pool
+Resources are elastic–which means they’re 
+flexible, so customers can be
+Customers pay only for what they use, 
+or reserve as they go
+●
+First, customers get computing resources that are on-demand and 
+self-service. Through a web interface, users get the processing power, storage, 
+and network they need with no need for human intervention.
+●
+Second, customers get access to those resources over the internet, from 
+anywhere they have a connection.
+●
+Third, the cloud provider has a big pool of those resources and allocates them 
+to users out of that pool. That allows the provider to buy in bulk and pass the 
+savings on to the customers. Customers don't have to know or care about the 
+exact physical location of those resources.
+●
+Fourth, the resources are elastic–which means they’re ﬂexible, so customers 
+can be. If they need more resources they can get more, and quickly. If they 
+need less, they can scale back.
+●
+And ﬁnally, customers pay only for what they use, or reserve as they go. If they 
+stop using resources, they stop paying.
+
+--- Page 7 ---
+That's it. That's the deﬁnition of cloud.
+
+--- Page 8 ---
+Why is the cloud model 
+so compelling nowadays?
+But why is the cloud model so compelling nowadays? To understand why, we need to 
+look at some history.
+
+--- Page 9 ---
+Colocation
+First wave
+RENT
+The trend towards cloud computing started with a ﬁrst wave known as colocation.
+
+--- Page 10 ---
+Colocation gave users the financial 
+efficiency of renting physical space
+Colocation gave users the ﬁnancial eﬃciency of renting physical space, instead of 
+investing in data center real estate.
+
+--- Page 11 ---
+Virtualized 
+data center
+Colocation
+Second wave
+First wave
+RENT
+Virtualized data centers of today, which is the second wave, share similarities with the 
+private data centers and colocation facilities of decades past.
+
+--- Page 12 ---
+The components of virtualized 
+data centers match the physical 
+building blocks of hosted computing 
+but now they’re virtual devices
+The components of virtualized data centers match the physical building blocks of 
+hosted computing—servers, CPUs, disks, load balancers, and so on—but now they’re 
+virtual devices.
+
+--- Page 13 ---
+User-controlled environment
+User-configured environment 
+With virtualization, enterprises still maintain the infrastructure; but it also remains a 
+user-controlled and user-conﬁgured environment.
+
+--- Page 14 ---
+Google’s business couldn’t move
+fast enough within the confines
+of the virtualization model
+Several years ago, Google realized that its business couldn’t move fast enough within 
+the conﬁnes of the virtualization model.
+
+--- Page 15 ---
+Virtualized 
+data center
+Colocation
+Container-based 
+architecture
+Second wave
+First wave
+Third wave
+RENT
+So Google switched to a container-based architecture—a fully automated, elastic 
+third-wave cloud that consists of a combination of automated services and scalable 
+data. 
+Services automatically provision and conﬁgure the infrastructure used to run 
+applications.
+
+--- Page 16 ---
+cloud available to Google customers
+
+--- Page 17 ---
+Google believes that, in the future, every company—regardless of size or industry—will 
+differentiate itself from its competitors through technology. Increasingly, that 
+technology will be in the form of software.
+Great software is based on high-quality data.
+
+--- Page 18 ---
+Every company is, or will eventually 
+become, a data company
+This means that every company is, or will eventually become, a data company.
+
+--- Page 19 ---
+PaaS - Platform as a service 
+Two new types of offerings:
+IaaS - infrastructure as a service
+The move to virtualized data centers introduced customers to two new types of 
+offerings:
+●
+infrastructure as a service, commonly referred to as IaaS, and
+●
+platform as a service, or PaaS.
+
+--- Page 20 ---
+Storage
+Raw compute
+Network capabilities
+IaaS offerings provide:
+IaaS offerings provide raw compute, storage, and network capabilities, organized 
+virtually into resources that are similar to physical data centers.
+
+--- Page 21 ---
+Libraries
+PaaS offerings
+PaaS offerings, in contrast, bind code to libraries that provide access to the 
+infrastructure application needs. This allows more resources to be focused on 
+application logic.
+
+--- Page 22 ---
+IaaS model
+Pay for what 
+they allocate
+PaaS model
+Pay for what 
+they use
+In the IaaS model, customers pay for the resources they allocate ahead of time; in the 
+PaaS model, customers pay for the resources they actually use.
+
+--- Page 23 ---
+As cloud computing has evolved, the 
+momentum has shifted toward managed 
+infrastructure and managed services
+As cloud computing has evolved, the momentum has shifted toward managed 
+infrastructure and managed services.
+
+--- Page 24 ---
+More reliably
+Deliver products/services
+More quickly 
+Leveraging managed resources and services allows companies to concentrate more 
+on their business goals and spend less time and money on creating and maintaining 
+their technical infrastructure.
+It allows companies to deliver products and services to their customers more quickly 
+and reliably.
+
+--- Page 25 ---
+Serverless cloud computing
+Serverless is yet another step in the evolution of cloud computing.
+
+--- Page 26 ---
+No infrastructure management needed
+Allows developers to concentrate on code
+It allows developers to concentrate on their code, rather than on server conﬁguration, 
+by eliminating the need for any infrastructure management. Serverless technologies 
+offered by Google
+
+--- Page 27 ---
+Cloud Functions 
+Manages event-driven code 
+as a pay-as-you-go service
+include Cloud Functions, which manages event-driven code as a pay-as-you-go 
+service, and
+
+--- Page 28 ---
+Cloud Run deploy containerized 
+microservices based application 
+in a fully-managed environment
+Cloud Run, which allows customers to deploy their containerized microservices based 
+application in a fully-managed environment.
+
+--- Page 29 ---
+Software as a Service (SaaS)
+While it’s outside the scope of this course, you might have heard about software as a 
+service, SaaS, and wondered what it is and how it ﬁts into the Cloud ecosphere.
+
+--- Page 30 ---
+Software as a Service applications 
+are not installed on your local computer 
+Software as a Service applications are not installed on your local computer.
+
+--- Page 31 ---
+Software as a Service (SaaS)
+Instead, they run in the cloud as a service and are consumed directly over the internet 
+by end users.
+
+--- Page 32 ---
+SaaS
+Popular Google applications such as Gmail, Docs, and Drive, that are a part of Google 
+Workspace, are all examples of SaaS.
+
+--- Page 33 ---
+Billions
+of dollars invested 
+over many years 
+It’s the largest network of its kind, and Google has invested billions of dollars over 
+many years to build it.
+
+--- Page 34 ---
+Lowest possible latencies
+Highest possible throughput
+100+ content caching nodes worldwide
+High demand content is cached for quicker access
+This network is designed to give customers the highest possible throughput and 
+lowest possible latencies for their applications by leveraging more than 100 content 
+caching nodes worldwide.
+These are locations where high demand content is cached for quicker access, 
+allowing applications to respond to user requests from the location that will provide 
+the quickest response time.
+
+--- Page 35 ---
+North America
+South America
+Europe
+Asia
+Australia
+America, South America, Europe, Asia, and Australia.
+
+--- Page 36 ---
+Durability
+App location affects
+Availability
+Latency
+Having multiple service locations is important because choosing where to locate 
+applications affects qualities like availability, durability, and latency, the latter of
+
+--- Page 37 ---
+Latency measures the time a packet 
+of information takes to travel 
+from its source to its destination
+which measures the time a packet of information takes to travel from its source to its 
+destination.
+
+--- Page 38 ---
+Zones
+Regions
+Location
+Each of these locations is divided into several different regions and zones.
+
+--- Page 39 ---
+Zones
+Regions
+Location
+Regions represent independent geographic areas and are composed of zones.
+
+--- Page 40 ---
+Region
+Zones
+London
+europe-west2
+europe-west2-a
+europe-west2-b
+europe-west2-c
+For example, London, or europe-west2, is a region that currently comprises three 
+different zones.
+
+--- Page 41 ---
+Zones
+Regions
+Location
+
+--- Page 42 ---
+Virtual Machine
+For example, if you launch a virtual machine using Compute Engine
+
+--- Page 43 ---
+Virtual Machine
+europe-west2-a
+europe-west2-b
+europe-west2-c
+Zones
+it will run in the zone that you specify
+
+--- Page 44 ---
+Virtual Machine
+europe-west2-a
+europe-west2-b
+europe-west2-c
+Zones
+Resource redundancy
+to ensure resource redundancy.
+
+--- Page 45 ---
+Application
+Regions
+Region 02
+Region 03
+Region 01
+You can run resources in different regions. 
+This is useful for bringing applications closer to users around the world, and also for 
+protection in case there are issues with an entire region,
+
+--- Page 46 ---
+Application
+Regions
+Region 01
+Region 02
+Region 03
+Natural disaster
+say, due to a natural disaster.
+
+--- Page 47 ---
+placing resources in a multi-region
+multi-region.
+
+--- Page 48 ---
+The Netherlands
+Belgium
+Cloud Spanner
+eur3 -Europe
+For example, Cloud Spanner multi-region conﬁgurations allow you to replicate the 
+database's data not just in multiple zones, but in multiple zones across multiple 
+regions, as deﬁned by the instance conﬁguration. 
+These additional replicas enable you to read data with low latency from multiple 
+locations close to or within the regions in the conﬁguration, like The Netherlands, and 
+Belgium.
+
+--- Page 49 ---
+Regions
+Zones
+increasing all the time.
+
+--- Page 50 ---
+cloud.google.com/about/locations
+You can ﬁnd the most up-to-date numbers at cloud.google.com/about/locations.
+
+--- Page 51 ---
+infrastructure, and all those racks of humming servers
+
+--- Page 52 ---
+use huge amounts of energy.
+
+--- Page 53 ---
+2%
+of the world’s
+electricity
+Altogether, existing data centers use roughly 2% of the world’s electricity. With this in 
+mind, Google works to make their data centers run as eﬃciently as possible.
+
+--- Page 54 ---
+Our customers
+Just like our customers, Google is trying to do the right things for the planet. We 
+Therefore, it’s useful to note that
+
+--- Page 55 ---
+Google's data centers 
+were the first to achieve 
+ISO 14001 certification
+Google's data centers were the ﬁrst to achieve ISO 14001 certiﬁcation, which is a 
+standard that maps out a framework for an organization to enhance its environmental 
+performance through improving resource eﬃciency and reducing waste.
+
+--- Page 56 ---
+The data center cooling system 
+in Finland is the first of its kind 
+anywhere in the world.
+Google’s data center, Hamina, Finland
+As an example of how this is being done, here’s Google’s data center in Hamina, 
+Finland.
+This facility is one of the most advanced and eﬃcient data centers in the Google ﬂeet. 
+Its cooling system, which uses sea water from the Bay of Finland, reduces energy use 
+and is the ﬁrst of its kind anywhere in the world.
+
+--- Page 57 ---
+Renewable energy
+Carbon neutral
+Carbon free
+Second decade
+Founding decade
+100%
+In our founding decade, Google became the ﬁrst major company to be carbon neutral.
+In our second decade, we were the ﬁrst company to achieve 100% renewable energy.
+By 2030, we aim to be the ﬁrst major company to operate completely carbon free.
+
+--- Page 58 ---
+1 Billion+
+Users 
+Because Google has nine services with more than a billion users, you can be assured 
+that security is always on the minds of Google's employees.
+
+--- Page 59 ---
+Google services run on.
+Let's talk about a few ways Google works to keep customers' data safe.
+
+--- Page 60 ---
+Google Infrastructure Security
+The security infrastructure can be explained in progressive layers, starting from the 
+physical security of our data centers, continuing on to how the hardware and software 
+that underlie the infrastructure are secured, and ﬁnally, describing the technical 
+constraints and processes in place to support operational security.
+
+--- Page 61 ---
+Google Infrastructure Security
+Secure boot stack
+Hardware design and provenance
+Premises security
+Hardware infrastructure layer
+We begin with the Hardware infrastructure layer which comprises three key security 
+features:
+●
+The ﬁrst is hardware design and provenance. Both the server boards and the 
+networking equipment in Google data centers are custom-designed by Google. 
+Google also designs custom chips, including a hardware security chip that's 
+currently being deployed on both servers and peripherals.
+●
+The next feature is a secure boot stack. Google server machines use a variety 
+of technologies to ensure that they are booting the correct software stack, 
+such as cryptographic signatures over the BIOS, bootloader, kernel, and base 
+operating system image.
+●
+This layer's ﬁnal feature is premises security. Google designs and builds its 
+own data centers, which incorporate multiple layers of physical security 
+protections. Access to these data centers is limited to only a very small 
+number of Google employees. Google additionally hosts some servers in 
+third-party data centers, where we ensure that there are Google-controlled 
+physical security measures on top of the security layers provided by the data 
+center operator.
+
+--- Page 62 ---
+Google Infrastructure Security
+Encryption of inter-service communication
+Service deployment layer
+Next is the Service deployment layer, where the key feature is encryption of 
+inter-service communication.
+Google’s infrastructure provides cryptographic privacy and integrity for remote 
+procedure call (“RPC”) data on the network. Google’s services communicate with each 
+other using RPC calls. The infrastructure automatically encrypts all infrastructure RPC 
+traﬃc that goes between data centers.
+Google has started to deploy hardware cryptographic accelerators that will allow it to 
+extend this default encryption to all infrastructure RPC traﬃc inside Google data 
+centers.
+
+--- Page 63 ---
+Google Infrastructure Security
+User identity
+User identity layer
+Then we have the User identity layer. 
+Google’s central identity service, which usually manifests to end users as the Google 
+login page, goes beyond asking for a simple username and password. The service 
+also intelligently challenges users for additional information based on risk factors 
+such as whether they have logged in from the same device or a similar location in the 
+past.
+Users can also employ secondary factors when signing in, including devices based on 
+the Universal 2nd Factor (U2F) open standard.
+
+--- Page 64 ---
+Google Infrastructure Security
+Encryption at rest
+Storage services layer
+On the Storage services layer we ﬁnd the encryption at rest security feature. 
+Most applications at Google access physical storage (in other words, “ﬁle storage”) 
+indirectly via storage services, and encryption using centrally managed keys is applied 
+at the layer of these storage services. Google also enables hardware encryption 
+support in hard drives and SSDs.
+
+--- Page 65 ---
+Google Infrastructure Security
+Denial of Service (“DoS”) protection
+Google Front End (“GFE”)
+Internet communication layer
+The next layer up is the Internet communication layer, and this comprises two key 
+security features.
+●
+Google services that are being made available on the internet, register 
+themselves with an infrastructure service called the Google Front End, which 
+ensures that all TLS connections are ended using a public-private key pair and 
+an X.509 certiﬁcate from a Certiﬁed Authority (CA), as well as following best 
+practices such as supporting perfect forward secrecy. The GFE additionally 
+applies protections against Denial of Service attacks.
+●
+Also provided is Denial of Service (“DoS”) protection. The sheer scale of its 
+infrastructure enables Google to simply absorb many DoS attacks. Google 
+also has multi-tier, multi-layer DoS protections that further reduce the risk of 
+any DoS impact on a service running behind a GFE.
+
+--- Page 66 ---
+Google Infrastructure Security
+Reducing insider risk
+Intrusion detection
+Employee Universal Second Factor (U2F) use
+Operational security layer
+Software development practices
+The ﬁnal layer is Google's Operational security layer which provides four key features.
+●
+First is intrusion detection. Rules and machine intelligence give Google’s 
+operational security teams warnings of possible incidents. Google conducts 
+Red Team exercises to measure and improve the effectiveness of its detection 
+and response mechanisms.
+●
+Next is reducing insider risk. Google aggressively limits and actively monitors 
+the activities of employees who have been granted administrative access to 
+the infrastructure.
+●
+Then there’s employee U2F use. To guard against phishing attacks against 
+Google employees, employee accounts require use of U2F-compatible Security 
+Keys.
+●
+Finally, there are stringent software development practices. Google employs 
+central source control and requires two-party review of new code. Google also 
+provides its developers libraries that prevent them from introducing certain 
+classes of security bugs. Additionally, Google runs a Vulnerability Rewards 
+Program where we pay anyone who is able to discover and inform us of bugs 
+in our infrastructure or applications.
+
+--- Page 67 ---
+cloud.google.com/security/security-design
+You can learn more about Google’s technical-infrastructure security at 
+cloud.google.com/security/security-design.
+
+--- Page 68 ---
+Organization
+Cloud vendor
+Some organizations are afraid to bring their workloads to the cloud because they're 
+afraid they'll get locked into a particular vendor.
+
+--- Page 69 ---
+Organization
+Cloud vendor
+However, if, for whatever reason, a customer decides that Google
+
+--- Page 70 ---
+Organization
+Cloud vendor
+is no longer the best provider for their needs, we provide them with the ability
+
+--- Page 71 ---
+Organization
+Cloud vendor
+to run their applications elsewhere.
+
+--- Page 72 ---
+Google publishes key elements of 
+technology using open source licenses to 
+create ecosystems that provide customers 
+with options other than Google
+Google publishes key elements of technology using open source licenses to create 
+ecosystems that provide customers with options other than Google.
+
+--- Page 73 ---
+TensorFlow is an open source library 
+for machine learning at the heart of 
+a strong open source ecosystem
+For example, TensorFlow, an open source software library for machine learning 
+developed inside Google, is at the heart of a strong open source ecosystem.
+
+--- Page 74 ---
+Kubernetes and Google Kubernetes 
+Engine give the ability to mix and match 
+microservices running across different clouds
+Google provides interoperability at multiple layers of the stack. Kubernetes and 
+Google Kubernetes Engine give customers the ability to mix and match microservices 
+running across different clouds,
+
+--- Page 75 ---
+Operations Suite let customer 
+monitor workloads across multiple 
+cloud providers
+multiple cloud providers.
+
+--- Page 76 ---
+structure.
+
+--- Page 77 ---
+Per-second billing
+Google was the ﬁrst major cloud provider to deliver per-second billing for its 
+infrastructure-as-a-service compute offering,
+
+--- Page 78 ---
+Per-second billing
+Compute Engine. In addition, per-second billing is now also offered for users of
+
+--- Page 79 ---
+Per-second billing
+Google Kubernetes Engine (our container infrastructure as a service), Dataproc (which 
+is the equivalent of the big data system Hadoop, but operating as a service), and App 
+Engine ﬂexible environment VMs (a platform as a service).
+We’ll explore these products and services later in the course.
+
+--- Page 80 ---
+Compute Engine
+Sustained-use discounts
+Compute Engine offers automatically applied sustained-use discounts, which are 
+automatic discounts that you get for running a virtual machine instance for a 
+signiﬁcant portion of the billing month.
+
+--- Page 81 ---
+Running an instance for more 
+than 25% of a month gives you
+a discount for every incremental 
+minute you use for that instance
+Speciﬁcally, when you run an instance for more than 25% of a month, Compute Engine 
+automatically gives you a discount for every incremental minute you use for that 
+instance.
+
+--- Page 82 ---
+Custom virtual machines
+Tailored pricing
+Custom virtual machine types allow Compute Engine virtual machines to be 
+ﬁne-tuned with optimal amounts of vCPU and memory for their applications so that 
+you can tailor your pricing for your workloads.
+
+--- Page 83 ---
+Search for product you are interested in
+Estimate
+Instances
+Our online pricing calculator can help estimate your costs.
+
+--- Page 84 ---
+cloud.google.com/products/calculator
+Search for product you are interested in
+Estimate
+Instances
+Visit cloud.google.com/products/calculator to try it out.
+
+--- Page 85 ---
+How can I make sure I don’t accidentally run 
+Now, you’re probably thinking, “How can I make sure I don’t accidentally run up a big 
+We provide a few tools to help.
+
+--- Page 86 ---
+Budgets
+Alerts
+Reports
+Quotas
+●
+You can deﬁne budgets at the billing account level or at the project level. A 
+budget can be a ﬁxed limit, or it can be tied to another metric; for example, a 
+percentage of the previous month’s spend.
+●
+To be notiﬁed when costs approach your budget limit, you can create an alert. 
+For example, with a budget limit of $20,000 and an alert set at 90%, you’ll 
+receive a notiﬁcation alert when your expenses reach $18,000. Alerts are 
+generally set at 50%, 90% and 100%, but can also be customized.  
+●
+expenditure based on a project or services.
+●
+the over-consumption of resources because of an error or a malicious attack,
+
+--- Page 87 ---
+Rate quota
+Allocation quota
+There are two types of quotas: rate quotas and allocation quotas. Both are applied at 
+the project level.
+
+--- Page 88 ---
+Rate quota
+Resets after a specific time
+Allocation quota
+Rate quotas reset after a speciﬁc time. For example, by default, the GKE service 
+100 seconds. After that 100 seconds, the limit is reset.
+
+--- Page 89 ---
+Rate quota
+Allocation quota
+Resets after a specific time
+Governs number of resources
+Allocation quotas govern the number of resources you can have in your projects. For 
+ﬁve Virtual Private Cloud networks.
+
+--- Page 90 ---
+You can change some quotas by requesting 
+Although projects all start with the same quotas, you can change some of them by

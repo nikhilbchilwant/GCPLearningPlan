@@ -1,0 +1,975 @@
+--- Page 1 ---
+Core Infrastructure
+Module 8
+On-demand course
+March 2022
+
+--- Page 2 ---
+Deploy
+Develop
+In this section of the course we’ll transition our focus from developing and deploying 
+in the cloud,
+
+--- Page 3 ---
+Monitoring
+Logging
+to logging and monitoring. Let’s begin with monitoring.
+
+--- Page 4 ---
+Monitoring is the foundation 
+of product reliability
+Monitoring is the foundation of product reliability.
+
+--- Page 5 ---
+Reveals what needs urgent attention
+Shows trends in application usage patterns
+Helps improve an application experience
+It reveals what needs urgent attention and shows trends in application usage 
+patterns, which can yield better capacity planning and generally help improve an 
+application client's experience and lessen their pain.
+
+--- Page 6 ---
+Google’s Site Reliability 
+Engineering book
+landing.google.com/sre/books
+In Google's Site Reliability Engineering book, which is available to read at 
+landing.google.com/sre/books,
+
+--- Page 7 ---
+Collecting, processing, aggregating, 
+and displaying real-time quantitative 
+data about a system, such as:
+Query counts and types
+Error counts and types
+Processing times
+Server lifetimes
+Google’s Site Reliability 
+Engineering book
+landing.google.com/sre/books
+monitoring is deﬁned as:
+"Collecting, processing, aggregating, and displaying real-time quantitative data about a 
+system, such as query counts and types, error counts and types, processing times, and 
+server lifetimes."
+
+--- Page 8 ---
+Ensure continued system operations
+Uncover trend analyses over time
+Build dashboards
+Alert personnel when systems violate 
+predefined SLOs
+Compare systems and systems changed
+Provide data for improved incident response
+Monitoring
+With monitoring, you can:
+●
+ensure continued system operations,
+●
+uncover trend analyses over time,
+●
+build dashboards,
+●
+alert personnel when systems violate predeﬁned service level objectives 
+(SLOs),
+●
+compare systems and systems changed,
+●
+and provide data for improved incident response–just to name a few tasks.
+
+--- Page 9 ---
+Capacity planning
+Testing
+Postmortems / root cause analyses
+Incident response
+Monitoring
+Developing
+Product
+An application client normally only sees the public side
+
+--- Page 10 ---
+Capacity planning
+Testing
+Postmortems / root cause analyses
+Incident response
+Developing
+Product
+Monitoring
+of a product, and as a result, developers and business stakeholders both tend to think 
+that the most crucial way to make the client happy is by spending the most time and 
+effort
+
+--- Page 11 ---
+Capacity planning
+Testing
+Postmortems / root cause analyses
+Incident response
+Developing
+Product
+Monitoring
+on developing that part of the product.  
+However, to be truly reliable, even the very best products still must be deployed
+
+--- Page 12 ---
+Capacity planning
+Testing
+Postmortems / root cause analyses
+Incident response
+Developing
+Product
+Monitoring
+into environments with enough capacity to handle the anticipated client load.
+
+--- Page 13 ---
+Capacity planning
+Testing
+Postmortems / root cause analyses
+Incident response
+Developing
+Product
+Monitoring
+Great products also need thorough testing, preferably automated testing, and a 
+reﬁned continuous integration/continuous development (CI/CD) release pipeline.
+
+--- Page 14 ---
+Capacity planning
+Testing
+Postmortems / root cause analyses
+Incident response
+Developing
+Product
+Monitoring
+Postmortems and root cause analyses are the DevOps team's way of letting the client 
+know
+
+--- Page 15 ---
+Capacity planning
+Testing
+Postmortems / root cause analyses
+Incident response
+Developing
+Product
+Monitoring
+why an incident happened and why it’s unlikely to happen again.
+
+--- Page 16 ---
+Capacity planning
+Testing
+Postmortems / root cause analyses
+Incident response
+Monitoring
+Developing
+Product
+In this context we’re discussing a system or software failure, but the term “incident” 
+can also be used to describe a breach of security. Here, transparency is key to 
+building trust.
+
+--- Page 17 ---
+Continual 
+improvement
+Dashboards
+Automated 
+alerts
+Monitoring 
+tools
+We need our products to improve continually, and we need data we can receive from 
+monitoring to make sure that happens.
+We need dashboards to provide business intelligence so our DevOps personnel have 
+the data they need to do their jobs. 
+We need automated alerts because humans tend to look at things only when there's 
+something important to look at.  An even better option is to construct automated 
+systems to handle as many alerts as possible so humans only have to look at the 
+most critical issues.
+Finally, we need monitoring tools that help provide data crucial to debugging 
+application functional and performance issues. We’ll look more closely at Google’s 
+integrated monitoring tools a bit later in this module.
+
+--- Page 18 ---
+Four Golden Signals
+Latency
+Traffic
+Saturation
+Errors
+There are “Four Golden Signals” that measure a system’s performance and reliability. 
+They are latency, traﬃc, saturation, and errors.
+
+--- Page 19 ---
+It directly affects the user 
+experience.
+Changes in latency could indicate 
+emerging issues.
+Its values may be tied to capacity 
+demands.
+It can be used to measure system 
+improvements.
+Latency
+Latency measures how long it takes a particular part of a system to return a result. 
+Latency is important because:
+●
+It directly affects the user experience.
+●
+Changes in latency could indicate emerging issues.
+●
+Its values may be tied to capacity demands.
+●
+And it can be used to measure system improvements.
+
+--- Page 20 ---
+How exactly is it measured?
+But how exactly is it measured? Sample latency metrics include:
+
+--- Page 21 ---
+Latency
+Page load latency
+Number of requests waiting for a thread
+Query duration
+Service response time
+Transaction duration
+Time to first response
+Time to complete data return
+●
+Page load latency
+●
+Number of requests waiting for a thread
+●
+Query duration
+●
+Service response time
+●
+Transaction duration
+●
+Time to ﬁrst response
+●
+Time to complete data return
+
+--- Page 22 ---
+Traffic
+It’s an indicator of current system 
+demand.
+Its historical trends are used for 
+capacity planning.
+It’s a core measure when 
+calculating infrastructure spend.
+The next signal is traﬃc, which measures how many requests are reaching your 
+system.
+Traﬃc is important because:
+●
+It’s an indicator of current system demand.
+●
+Its historical trends are used for capacity planning.
+●
+And it’s a core measure when calculating infrastructure spend.
+Sample traﬃc metrics include:
+
+--- Page 23 ---
+Traffic
+# HTTP requests per second
+# requests for static vs. dynamic content
+Network I/O
+# concurrent sessions
+# transactions per second
+# of retrievals per second
+# of active requests
+# of write ops
+# of read ops
+# of active connections
+●
+number of HTTP requests per second
+●
+number of requests for static vs. dynamic content
+●
+Network I/O
+●
+number of concurrent sessions
+●
+number of transactions per second
+●
+number of retrievals per second
+●
+number of active requests
+●
+number of write ops
+●
+number of read ops
+●
+And number of active connections
+
+--- Page 24 ---
+Saturation
+It focuses on the most constrained 
+resources.
+It’s frequently tied to degrading 
+performance as capacity is reached.
+It's an indicator of how full the 
+service is.
+The third signal is saturation, which measures how close to capacity a system is. It’s 
+important to note, though, that capacity is often a subjective measure that depends 
+on the underlying service or application. 
+Saturation is important because:
+●
+It's an indicator of how full the service is.
+●
+It focuses on the most constrained resources.
+●
+And it’s frequently tied to degrading performance as capacity is reached. 
+Sample capacity metrics include:
+
+--- Page 25 ---
+% memory utilization
+% thread pool utilization
+% cache utilization
+% disk utilization
+% CPU utilization
+Disk quota
+Memory quota
+# of available connections
+And # of users on the system
+Saturation
+●
+% memory utilization
+●
+% thread pool utilization
+●
+% cache utilization
+●
+% disk utilization
+●
+% CPU utilization
+●
+Disk quota
+●
+Memory quota
+●
+number of of available connections
+●
+And number of of users on the system
+
+--- Page 26 ---
+Errors
+They may indicate that something 
+is failing
+They may indicate configuration 
+or capacity issues
+They can indicate service level 
+objective violations
+An error might mean it's time 
+to send out an alert
+The fourth signal is errors, which are events that measure system failures or other 
+issues. Errors are often raised when a ﬂaw, failure, or fault in a computer program or 
+system causes it to produce incorrect or unexpected results, or behave in unintended 
+ways.  
+Errors are important because:
+●
+They may indicate that something is failing.
+●
+They may indicate conﬁguration or capacity issues.
+●
+They can indicate service level objective violations.
+●
+And an error might mean it's time to send out an alert.
+
+--- Page 27 ---
+Errors
+Wrong answers or incorrect content
+# 400/500 HTTP codes
+# failed requests
+# exceptions
+# stack traces
+Servers that fail liveness checks
+And # dropped connections
+Sample error metrics include:
+●
+Wrong answers or incorrect content
+●
+Number of 400/500 HTTP codes
+●
+Number of failed requests
+●
+Number of exceptions
+●
+Number of stack traces
+●
+Servers that fail liveness checks
+●
+And number of dropped connections
+
+--- Page 28 ---
+Service level objective
+Service level indicator
+Service level agreement
+Now let’s shift our focus to SLIs, SLOs and SLAs, which are all types of targets set for 
+a system’s Four Golden Signal metrics.
+
+--- Page 29 ---
+Carefully selected monitoring 
+metrics that measure one 
+aspect of a service's reliability
+Service Level Indicator
+Service level indicators, or SLIs, are carefully selected monitoring metrics that 
+measure one aspect of a service's reliability.
+
+--- Page 30 ---
+Number of good events
+Count of all valid events
+Divided
+Ideally, SLIs should have a close linear relationship with your users' experience of that 
+reliability, and we recommend expressing them as the ratio of two numbers: the 
+number of good events divided by the count of all valid events.
+
+--- Page 31 ---
+Combines a service level indicator 
+with a target reliability and will generally 
+be somewhere just short of 100%, for 
+example, 99.9% ("three nines")
+Service Level Objective
+A Service level objective, or SLO, combines a service level indicator with a target 
+reliability. If you express your SLIs as is commonly recommended, your SLOs will 
+generally be somewhere just short of 100%, for example, 99.9%, or "three nines."
+
+--- Page 32 ---
+Specific
+Measurable
+Achievable
+Relevant
+Time-bound
+S
+M
+A
+R
+T
+You can't measure everything, so when possible, you should choose SLOs that are 
+S.M.A.R.T.
+●
+SLOs should be speciﬁc. A question such as “Is the site fast enough for you?” 
+is not speciﬁc; it's subjective. A statement such as “The 95th percentile of 
+results are returned in under 100 milliseconds” is speciﬁc. 
+●
+SLOs need to be based on indicators that are measurable. A lot of monitoring 
+is numbers, grouped over time, with math applied. An SLI must be a number or 
+a delta; something we can measure and place in a mathematical equation.
+●
+SLO goals should be achievable. "100% Availability" might sound good, but it's 
+not possible to obtain, let alone maintain, over an extended window of time. 
+●
+SLOs should be relevant. Does it matter to the user? Will it help achieve 
+application-related goals? If not, then it’s a poor metric. 
+●
+And SLOs should be time-bound. You want a service to be 99% available? 
+That’s ﬁne. Is that per year? Per month? Per day? Does the calculation look at 
+speciﬁc windows of set time, from Sunday to Sunday for example, or is it a 
+rolling period of the last seven days?
+If we don't know the answers to those types of questions, it can’t be measured 
+accurately.
+
+--- Page 33 ---
+Commitments made to your customers 
+that your systems and applications will 
+have only a certain amount of down time
+Service Level Agreement
+And then there are Service Level Agreements, or SLAs, which are commitments 
+made to your customers that your systems and applications will have only a certain 
+amount of “down time.”
+
+--- Page 34 ---
+The minimum levels of service that you promise 
+to provide to your customers
+What happens when you break that promise
+An SLA describes the minimum levels of service that you promise to provide to your 
+customers and what happens when you break that promise.
+
+--- Page 35 ---
+SLA 
+Service
+Paying customer
+If your service has paying customers, an SLA may include some
+
+--- Page 36 ---
+SLA compensation
+Service outage
+Paying customer
+way of compensating them with refunds or credits when that service has an outage 
+that is longer than this agreement allows.
+
+--- Page 37 ---
+Alerting thresholds
+SLA - Min levels of service 
+To give you the opportunity to detect problems and take remedial action before your 
+reputation is damaged, your alerting thresholds are often substantially higher than the 
+minimum levels of service documented in your SLA.
+
+--- Page 38 ---
+To improve service reliability, all parts of the 
+business must agree that these are an accurate 
+measure of user experience and must agree to 
+use them as a primary driver for decision making
+For SLOs, SLIs, and SLAs to help improve service reliability, all parts of the business 
+must agree that they are an accurate measure of user experience and must also 
+agree to use them as a primary driver for decision making.
+
+--- Page 39 ---
+Being out of SLO must have concrete, well-documented consequences, just as there 
+are consequences for breaching SLAs.
+
+--- Page 40 ---
+Slowing down the rate of change
+Engineering effort toward eliminating risks 
+ Improving reliability 
+For example, slowing down the rate of change and directing more engineering effort 
+toward eliminating risks and improving reliability
+
+--- Page 41 ---
+Slowing down the rate of change
+Engineering effort toward eliminating risks 
+ Improving reliability 
+are actions that could be taken to get your product back to meeting its SLOs faster.
+
+--- Page 42 ---
+Operation
+teams
+Strong executive 
+support
+Change in 
+development practice
+Operations teams need strong executive support to enforce these consequences and 
+effect change in your development practice.
+
+--- Page 43 ---
+Monitoring
+Logging
+Error reporting
+Debugging
+monitoring, logging, error reporting, and debugging tools.
+
+--- Page 44 ---
+On-premises
+Cloud
+Observability tools
+Physical check
+If you've ever worked with on-premises environments, you know that you can 
+physically touch the servers. If an application becomes unresponsive, someone can 
+physically determine why that happened. 
+In the cloud though, the servers aren't yours—they're Google’s—and you can’t 
+physically inspect them. So the question becomes, how do you know what's 
+happening with your server, or database, or application?
+The answer is by using Google’s integrated observability tools.
+
+--- Page 45 ---
+Capture Signals
+Metrics
+Apps
+Services
+Platform
+Microservices
+Logs
+Apps
+Services
+Platform
+Trace
+Apps
+Observability starts with signals, which are metric, logging, and trace data captured 
+and integrated into Google products from the hardware layer up.
+
+--- Page 46 ---
+Capture Signals
+Visualize and Analyze
+Metrics
+Apps
+Services
+Platform
+Microservices
+Logs
+Apps
+Services
+Platform
+Trace
+Apps
+Dashboards
+Metrics Explorer
+Logs Explorer
+Service Monitoring
+Health Checks
+Snapshot debugger  
+Profiler
+From those products:
+●
+visualized in dashboards and through the Metrics Explorer. 
+●
+Automated and custom logs can be dissected and analyzed in the Logs 
+Explorer. 
+●
+Services can be monitored for compliance with service level objectives (SLOs), 
+and error budgets can be tracked.
+●
+Health checks can be used to check uptime and latency for external-facing 
+sites and services. 
+●
+And running applications can be debugged And running applications can be 
+debugged and proﬁled.
+
+--- Page 47 ---
+Capture Signals
+Visualize and Analyze
+Metrics
+Apps
+Services
+Platform
+Microservices
+Logs
+Apps
+Services
+Platform
+Trace
+Apps
+Dashboards
+Metrics Explorer
+Logs Explorer
+Service Monitoring
+Health Checks
+Snapshot debugger  
+Profiler
+SLO
+Alerts
+Manage Incidents
+Error Reporting
+When incidents occur:
+●
+Signal data can generate automated alerts to code or, through various 
+information channels, to key personnel. 
+●
+Error Reporting can help operations and developer teams spot, count, and 
+analyze crashes in cloud-based services. 
+●
+Service Level Objectives should be adhered to.
+
+--- Page 48 ---
+Troubleshoot
+Capture Signals
+Visualize and Analyze
+Metrics
+Apps
+Services
+Platform
+Microservices
+Logs
+Apps
+Services
+Platform
+Trace
+Apps
+Dashboards
+Metrics Explorer
+Logs Explorer
+Service Monitoring
+Health Checks
+Snapshot debugger  
+Profiler
+SLO
+Alerts
+Manage Incidents
+Error Reporting
+And the visualization and analysis tools can then help troubleshoot what's happening 
+Ultimately, you won't miss that easy server access, because Google provides more 
+precise insights into your Cloud install than you ever had on-premises.
+
+--- Page 49 ---
+Monitoring
+Logging
+Error reporting
+Debugging
+that are most applicable for those in operations roles that work with monitoring, 
+logging, error reporting, and debugging.
+
+--- Page 50 ---
+Monitoring
+Logging
+Error reporting
+Debugging
+projects, they often ﬁrst think of monitoring.
+
+--- Page 51 ---
+Measurements 
+Math
+Signal data
+Align data
+As we stated previously, monitoring starts with signal data. Metrics take 
+measurements and use math to align those measurements over time.
+
+--- Page 52 ---
+Raw CPU usage
+Average
+Value per minute
+For example, it might be taking raw CPU usage measurement values and averaging 
+them to produce a single value per minute.
+
+--- Page 53 ---
+Streams of metric data
+data, which can be incorporated into dashboards, alerts, and several other key tools.
+
+--- Page 54 ---
+BigQuery
+Queries in flight, scanned 
+bytes billed, slots used 
+Compute
+CPU and memory utilization, 
+Uptime, disk throughput
+Cloud Run
+CPU utilization, billable time, 
+memory utilization
+Applications
+OpenTelemetry custom 
+metrics
+Monitoring
+When data scientists run massive, scalable queries in BigQuery, it’s important for 
+them to know how many queries are currently in ﬂight, how many bytes have been 
+scanned and added to the bill, and data slot usage patterns. 
+It could also be critical to DevOps teams running containerized applications in Cloud 
+Run to know CPU and memory utilization and app bill time. 
+If those same DevOps teams want to augment the signal metrics from their custom 
+application wherever it's running, they could use the open-source OpenTelementry 
+and create their own metrics.
+And workloads on Compute Engine will beneﬁt from CPU and memory utilization data, 
+along with uptime, disk throughput, and many other metrics.
+
+--- Page 55 ---
+Provides visibility into the performance, uptime, 
+and overall health of cloud-powered applications
+Collects metrics, events, and metadata from 
+projects, logs, services, systems, agents, 
+custom code, and various common application 
+components including:
+Cassandra, Nginx, Apache Web Server, 
+Elasticsearch, and many others. 
+Ingests that data and generates insights 
+Cloud Monitoring
+Cloud Monitoring provides visibility into the performance, uptime, and overall health 
+of cloud-powered applications.
+It collects metrics, events, and metadata from projects, logs, services, systems, 
+agents, custom code, and various common application components, including 
+Cassandra, Nginx, Apache Web Server, and Elasticsearch. 
+Cloud Monitoring ingests that data and generates insights via dashboards, Metrics 
+Explorer charts, and automated alerts.
+
+--- Page 56 ---
+Monitoring
+Logging
+Error reporting
+Debugging
+
+--- Page 57 ---
+Collect
+Store
+Search
+Analyze
+Monitor
+Alert 
+Cloud Logging
+Cloud Logging allows users to collect, store, search, analyze, monitor, and alert on log 
+App Engine, Cloud Run, Compute Engine VMs running the logging agent, and GKE.
+
+--- Page 58 ---
+Log analysis
+Entries can be exported to several destinations
+Pub/Sub messages can be analyzed in near-real 
+time using custom code or stream processing 
+BigQuery allows examination of logging data 
+through SQL queries
+Archived log files in Cloud Storage can be analyzed 
+with several tools and techniques
+Cloud Logging
+Logging entries can also be exported to several destinations for alternative or further 
+analysis.
+Pub/Sub messages can be analyzed in near-real time using custom code or stream 
+processing technologies like Dataﬂow.
+BigQuery allows analysts to examine logging data through SQL queries.
+And archived log ﬁles in Cloud Storage can be analyzed with several tools and 
+techniques.
+
+--- Page 59 ---
+Log export
+Data can be exported as files to Cloud Storage
+Data can be exported as messages through 
+Pub/Sub
+Data can be exported into BigQuery tables
+Log-based metrics can be created and integrated
+Cloud Logging
+Log data can be exported as ﬁles to Cloud Storage, as messages through Pub/Sub, or 
+into BigQuery tables.
+Log-based metrics can be created and integrated into Cloud Monitoring dashboards, 
+alerts, and service SLOs.
+
+--- Page 60 ---
+Log retention
+Default log retention depends on the log type
+Data access logs are retained by default for 30 
+days and up to a maximum of 3,650 days
+Admin logs are stored by default for 400 days
+Logs can be exported to Cloud Storage or 
+BigQuery to extend retention 
+Cloud Logging
+Default log retention in Cloud Logging depends on the log type.
+Data access logs are retained by default for 30 days, but this is conﬁgurable up to a 
+maximum of 3,650 days.
+Admin logs are stored by default for 400 days.
+Logs can be exported to Cloud Storage or BigQuery to extend retention.
+
+--- Page 61 ---
+The logs visible to you in Cloud Logging vary, 
+you're using in your project or organization
+resources you're using in your project or organization.
+
+--- Page 62 ---
+Cloud Audit Logs
+Agent Logs
+Network Logs
+Service Logs
+Four key log categories are audit logs, agent logs, network logs, and service logs.
+
+--- Page 63 ---
+Cloud Audit Logs
+Who did what, where?
+Admin Activity
+Data Access
+System Event
+Access Transparency
+Agent Logs
+Network Logs
+Service Logs
+Cloud Audit Logs helps answer the question, "Who did what, where, and when?" 
+Admin activity tracks conﬁguration changes.
+Data access tracks calls that read the conﬁguration or metadata of resources and 
+user-driven calls that create, modify, or read user-provided resource data.
+conﬁguration of resources.
+And Access Transparency provides you with logs that capture the actions Google 
+personnel take when accessing your content.
+
+--- Page 64 ---
+Cloud Audit Logs
+Who did what, where?
+Admin Activity
+Data Access
+System Event
+Access Transparency
+Agent Logs
+Network Logs
+Service Logs
+Fluentd agent
+Agent logs use a Google-customized and packaged Fluentd agent that can be 
+instances–for example, Compute Engine, Managed VMs, or Containers–and AWS EC2 
+instances.
+
+--- Page 65 ---
+Cloud Audit Logs
+Who did what, where?
+Admin Activity
+Data Access
+System Event
+Access Transparency
+Agent Logs
+Network Logs
+Service Logs
+Fluentd agent
+VPC flow
+Firewall rules
+NAT gateway
+Network logs provide both network and security operations with in-depth network 
+service telemetry. VPC Flow Logs records samples of VPC network ﬂow and can be 
+used for network monitoring, forensics, real-time security analysis, and expense 
+optimization.
+Firewall Rules Logging allows you to audit, verify, and analyze the effects of your 
+ﬁrewall rules.
+NAT Gateway logs capture information on NAT network connections and errors.
+
+--- Page 66 ---
+Cloud Audit Logs
+Who did what, where?
+Admin Activity
+Data Access
+System Event
+Access Transparency
+Agent Logs
+Network Logs
+Service Logs
+Fluentd agent
+VPC flow
+Firewall rules
+NAT gateway
+Standard Out / Error
+Service logs provide access to logs created by developers deploying code to Google 
+Cloud. For example, if they build a container using Node.js and deploy it to Cloud Run, 
+any logging to Standard Out or Standard Error will automatically be sent to Cloud 
+Logging for easy, centralized viewing.
+
+--- Page 67 ---
+Monitoring
+Logging
+Error reporting
+Debugging
+Let’s round off this section of the course by taking a look at the tools offered by
+
+--- Page 68 ---
+Counts, analyzes, and aggregates the 
+crashes in your running cloud services.
+Management interface displays the results 
+with sorting and filtering capabilities.
+A dedicated view shows the error details: 
+time chart, occurrences, affected user 
+count, first- and last-seen dates, and a 
+cleaned exception stack trace.
+Create alerts to receive notifications on 
+new errors.
+Error Reporting
+Error Reporting counts, analyzes, and aggregates the crashes in your running cloud 
+services. Crashes in most modern languages are “Exceptions,” which aren’t caught 
+and handled by the code itself.
+Its management interface displays the results with sorting and ﬁltering capabilities.
+A dedicated view shows the error details: time chart, occurrences, affected user 
+count, ﬁrst- and last-seen dates, and a cleaned exception stack trace.
+You can also create alerts to receive notiﬁcations on new errors.
+
+--- Page 69 ---
+Collects latency data from distributed applications 
+Captures traces from applications deployed on App 
+Engine, Compute Engine VMs, and Google 
+Kubernetes Engine containers.
+Performance insights are provided in near-real time.
+Automatically analyzes all of your application's 
+traces to generate in-depth latency reports to 
+surface performance degradations.
+Continuously gathers and analyzes trace data to 
+automatically identify recent changes to application 
+performance.
+Cloud Trace
+Cloud Trace, based on the tools Google uses on its production services, is a tracing 
+system that collects latency data from your distributed applications and displays it in 
+Trace can capture traces from applications deployed on App Engine, Compute Engine 
+VMs, and Google Kubernetes Engine containers.
+Performance insights are provided in near-real time, and Trace automatically analyzes 
+all of your application's traces to generate in-depth latency reports to surface 
+performance degradations.
+Trace continuously gathers and analyzes trace data to automatically identify recent 
+changes to your application's performance.
+
+--- Page 70 ---
+Poorly performing code increases the latency and cost of applications and web 
+services every day, without anyone knowing or doing anything about it.
+
+--- Page 71 ---
+Uses statistical techniques and extremely 
+low-impact instrumentation that runs across all 
+production application instances to provide a 
+complete CPU and heap picture of an application.
+Allows developers to analyze applications running 
+platforms, or on-premises, with support for Java, 
+Go, Python, and Node.js.
+Presents the call hierarchy and resource 
+consumption of the relevant function in an 
+interactive flame graph.
+Cloud Profiler
+Cloud Proﬁler changes this by using statistical techniques and extremely low-impact 
+instrumentation that runs across all production application instances to provide a 
+complete CPU and heap picture of an application without slowing it down.
+With broad platform support that includes Compute Engine VMs, App Engine, and 
+Kubernetes, it allows developers to analyze applications running anywhere, including 
+Python, and Node.js.
+Cloud Proﬁler presents the call hierarchy and resource consumption of the relevant 
+function in an interactive ﬂame graph that helps developers understand which paths 
+consume the most resources and the different ways in which their code is actually 
+called.

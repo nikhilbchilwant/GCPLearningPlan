@@ -1,0 +1,724 @@
+--- Page 1 ---
+Core Infrastructure
+Module 6
+On-demand course
+March 2022
+
+--- Page 2 ---
+Virtual machines
+Networks
+Storage
+Containers
+options and beneﬁts related to using virtual machines, networks, storage, and 
+containers in the Cloud.
+
+--- Page 3 ---
+Develop
+In this section of the course, we’ll turn our attention to developing applications in the 
+Cloud.
+
+--- Page 4 ---
+App Engine is a fully managed, serverless platform 
+for developing and hosting web applications at scale
+We’ll begin with App Engine, which is a fully managed, serverless platform for 
+developing and hosting web applications at scale. 
+So, how does it work?
+
+--- Page 5 ---
+Languages
+Libraries
+Frameworks
+With App Engine, you can choose from popular coding languages, libraries, and 
+frameworks to develop apps with tools you’re familiar with, and then automatically 
+provision servers and scale app instances based on demand.
+This means you can upload your code and Google will manage your app's availability.
+
+--- Page 6 ---
+Languages
+Eclipse
+IntelliJ
+Maven
+Examples:
+Libraries
+Frameworks
+Git
+Jenkins
+PyCharm
+Coding options include Eclipse, IntelliJ, Maven, Git, Jenkins, and PyCharm.
+
+--- Page 7 ---
+With App Engine, there are no servers to provision or maintain.
+
+--- Page 8 ---
+NoSQL datastores
+Built-in services 
+and APIs
+Memcache
+Load balancing
+Health checks
+Application logging
+User authentication API
+App Engine provides built-in services and APIs, like NoSQL datastores, Memcache, 
+load balancing, health checks, application logging, and a user authentication API 
+that’s common to most applications.
+
+--- Page 9 ---
+App Engine also offers software development kits, SDKs, to help you develop, deploy, 
+and manage your apps on your local machine.
+
+--- Page 10 ---
+APIs and libraries
+Sandbox environment
+Deployment tools 
+Each SDK includes:
+Each SDK includes:
+●
+All of the APIs and libraries available to App Engine
+●
+A simulated, secure sandbox environment that emulates all of the App Engine 
+services on your local computer
+●
+And deployment tools to upload your application to the cloud and manage 
+different versions
+
+--- Page 11 ---
+The SDK manages your application 
+console manages your application
+in production
+your application in production.
+
+--- Page 12 ---
+Create new applications
+Configure domain names
+Change which version is live
+Examine access and error logs
+●
+create new applications,
+●
+conﬁgure domain names,
+●
+change which version of your application is live,
+●
+examine access and error logs,
+and much more.
+
+--- Page 13 ---
+Keeps web 
+applications safe
+and risk management platform–keeps web applications safe.
+automatically scan and detect common web application vulnerabilities.
+
+--- Page 14 ---
+Standard
+Flexible
+There are two types of App Engine environments: standard and ﬂexible.
+
+--- Page 15 ---
+Standard 
+environment
+The App Engine standard environment is based on container instances running on 
+Google's infrastructure. 
+Containers are preconﬁgured with a runtime from a standardized list of supported 
+languages and versions, which includes libraries that support App Engine standard 
+APIs.
+
+--- Page 16 ---
+For many applications, the standard environment 
+runtimes and libraries may be all you need
+For many applications, the standard environment runtimes and libraries may be all 
+you need.
+
+--- Page 17 ---
+Persistent storage with queries, sorting, and transactions
+Automatic scaling and load balancing
+Asynchronous task queues for performing work outside 
+the scope of a request
+Scheduled tasks for triggering events at specified times 
+or regular intervals
+Standard 
+environment
+Standard environment features include:
+●
+Persistent storage with queries, sorting, and transactions
+●
+Automatic scaling and load balancing
+●
+Asynchronous task queues for performing work outside the scope of a request
+●
+Scheduled tasks for triggering events at speciﬁed times or regular intervals
+●
+
+--- Page 18 ---
+Use specified versions of Java, Python, 
+PHP, Go, Node.js, and Ruby 
+Application must conform to sandbox 
+constraints that are dependent on runtime
+Standard 
+environment
+There are a couple of requirements for using the standard environment:
+1.
+You must use speciﬁed versions of Java, Python, PHP, Go, Node.js, and Ruby, 
+and
+2.
+Your application must conform to sandbox constraints that are dependent on 
+runtime.
+
+--- Page 19 ---
+Graphic required
+Standard 
+environment
+Applications run in a secure, sandboxed environment. This allows the App Engine 
+standard environment to distribute requests across multiple servers and scale servers 
+to meet traﬃc demands.
+
+--- Page 20 ---
+Graphic required
+This means that your application runs within its own secure, reliable environment
+
+--- Page 21 ---
+Graphic required
+that is independent of the hardware, operating system, or physical location of the 
+server.
+
+--- Page 22 ---
+Develop web app 
+and test locally
+Deploy to App 
+Engine with SDK
+App Engine scales and 
+services the app
+A standard environment workﬂow typically follows these three steps:
+●
+First, a web application is developed and tested locally.
+●
+Second, the SDK is used to deploy the application to App Engine.
+●
+And third, App Engine scales and services the application.
+
+--- Page 23 ---
+Flexible
+environment
+App Engine also offers a ﬂexible environment. 
+If the standard environment’s sandbox model is too restrictive for you, the ﬂexible 
+environment can let you specify the type of container your web application will run in.
+
+--- Page 24 ---
+Docker containers
+Compute Engine VM
+Compute Engine virtual machines.
+
+--- Page 25 ---
+Flexible
+environment
+Compute Engine VM
+In this case, App Engine manages Compute Engine machines for you.
+
+--- Page 26 ---
+Instances are health-checked, healed, and co-located
+Critical, backward-compatible updates are automatically 
+applied to the underlying operating system
+VM instances are automatically located by geographical 
+region according to the settings in your project
+VM instances are restarted on a weekly basis
+Flexible
+environment
+This means that:
+●
+Instances are health-checked, healed as necessary, and co-located with other 
+module instances within the project.
+●
+Critical, backward-compatible updates are automatically applied to the 
+underlying operating system.
+●
+VM instances are automatically located by geographical region according to 
+the settings in your project. Google's management services ensure that all of a 
+project's VM instances are co-located for optimal performance.
+●
+And VM instances are restarted on a weekly basis. During restarts, Google's 
+management services will apply any necessary operating system and security 
+updates.
+
+--- Page 27 ---
+Microservices
+Authorization
+SQL & NoSQL databases
+Traffic splitting
+Logging
+Search
+Versioning
+Security scanning
+Memcache
+Content delivery networks 
+The ﬂexible environment supports microservices, authorization, SQL and NoSQL 
+databases, traﬃc splitting, logging, search, versioning, security scanning, Memcache, 
+and content delivery networks.
+
+--- Page 28 ---
+Benefit from custom configurations and 
+libraries, while focusing on writing code  
+Customize the runtime and the operating 
+system of your virtual machine. Standard 
+runtimes include Python, Java, Go, Node.js, 
+PHP, .NET, and Ruby
+Customize or provide runtimes by supplying 
+a custom Docker image or Dockerfile 
+App Engine Flexible allows users to also beneﬁt from custom conﬁgurations and 
+libraries while still keeping their main focus on what they do best – writing code.
+In addition, the App Engine ﬂexible environment allows you to customize the runtime 
+and the operating system of your virtual machine by using Dockerﬁles. As in App 
+Engine Standard, supported runtimes include Python, Java, Go, Node.js, PHP, and 
+Ruby.
+However, in App Engine Flexible, developers can also use different versions of these 
+runtimes or provide their own custom runtime by supplying a custom Docker image or 
+using a Dockerﬁle from the open source community.
+
+--- Page 29 ---
+Standard environment 
+Flexible environment 
+Instance startup
+Seconds
+Minutes
+SSH access
+No
+Yes (although not by default)
+Write to local disk
+No (some runtimes have read and 
+write access to the /tmp directory)
+Yes, ephemeral (disk initialized on 
+each VM startup)
+Support for 3rd-party binaries
+For certain languages
+Yes
+Network access
+Via App Engine services
+Yes
+Pricing model
+After free tier usage, pay per instance 
+class, with automatic shutdown
+Pay for resource allocation per hour; 
+no automatic shutdown
+So, how do these two environments compare to each other?
+Let’s start with the standard environment, which is fast. It starts up instances of your 
+application in seconds, but you have less access to the infrastructure in which your 
+application runs.
+With the standard environment, you can’t use SSH to connect to the virtual machines 
+on which your application runs, and you can’t write to a local disk.
+The standard environment does support third-party binaries for certain languages, 
+and you can use App Engine to make calls to the network.
+Finally, in terms of pricing, after a free tier usage, you pay per instance class with 
+automatic shutdown.
+The ﬂexible environment takes minutes to start up, instead of seconds.
+But it lets you use SSH to connect to the virtual machines on which your application 
+runs, it lets you use local disk for scratch space, it lets you install third-party software, 
+and it lets your application make calls to the network without going through App 
+Engine.
+In terms of pricing, with the ﬂexible environment, you pay for resource allocation per 
+hour with no automatic shutdown.
+
+--- Page 30 ---
+App Engine
+GKE
+Because App Engine uses Docker containers, you may be wondering how App Engine 
+compares to Google Kubernetes Engine.
+
+--- Page 31 ---
+Standard 
+environment
+App Engine's standard environment is for people who want the service to take 
+maximum control of their web and mobile application’s deployment and scaling.
+
+--- Page 32 ---
+GKE
+Kubernetes
+Google Kubernetes Engine, however, gives the application owner the full ﬂexibility of 
+Kubernetes.
+
+--- Page 33 ---
+App Engine's flexible environment 
+is somewhere between the two
+App Engine's ﬂexible environment is somewhere between the two.
+
+--- Page 34 ---
+Cloud Endpoints
+API
+API 
+Management
+Now that you’ve had a thorough overview of App Engine, let’s transition to Cloud 
+application programming interface, or API.
+So what exactly is an API?
+
+--- Page 35 ---
+Software service
+Complex
+Changeable
+Implementation
+Brittle
+ Error-prone
+Manually coded
+A software service’s implementation can be complex and changeable. 
+If other software services had to be explicitly coded in detail in order to use that 
+service, the result would be brittle and error-prone.
+
+--- Page 36 ---
+A clean, well-defined interface
+Underlying implementation can change
+Changes to the API are made with versions
+APIs
+So instead, application developers structure the software they write so that it presents 
+a clean, well-deﬁned interface that hides unnecessary detail, and then they document 
+that interface. That’s an application programming interface.
+The underlying implementation can change, as long as the interface doesn’t, and 
+other pieces of software that use the API don’t have to know or care.
+Sometimes you do have to change an API, perhaps to add or deprecate a feature. To 
+cleanly make this kind of change to the API, developers create versions. For example, 
+version 2 of an API might contain calls that version 1 does not. This means that 
+programs that consume the API can specify the API version they want to use in their 
+calls.
+
+--- Page 37 ---
+Cloud Endpoints
+API Gateway
+API 
+Management
+management tools: Cloud Endpoints, API Gateway, and Apigee API Management.
+
+--- Page 38 ---
+Distributed API management system
+Provides an API console, hosting, logging, monitoring,
+and other features
+Use with any APIs that support the OpenAPI Specification
+Supports applications running in App Engine, Google Kubernetes 
+Engine, and Compute Engine
+Clients include Android, iOS, and Javascript
+Cloud Endpoints
+●
+Cloud Endpoints is a distributed API management system that uses a 
+distributed Extensible Service Proxy, which is a service proxy that runs in its 
+own Docker container. The goal is to help you create and maintain even the 
+most demanding APIs with low latency and high performance. 
+●
+Cloud Endpoints provides an API console, hosting, logging, monitoring, and 
+other features to help you create, share, maintain, and secure your APIs. 
+●
+You can use Cloud Endpoints with any APIs that support the OpenAPI 
+Speciﬁcation.
+●
+Cloud Endpoints supports applications running in App Engine, Google 
+Kubernetes Engine, and Compute Engine.
+●
+Clients include Android, iOS, and Javascript.
+
+--- Page 39 ---
+Backend implementations can vary for a single service provider
+Provide secure access to your backend services through a 
+well-defined REST API
+Clients consume your REST APIS to implement standalone apps
+API Gateway
+API Gateway is another API management tool.
+●
+Web-based services today provide a huge variety of functionality, meaning 
+everything from map, weather, and image services, to games, auctions, and 
+many other service types. Service providers have many options for how to 
+implement, deploy, and manage their services. For example, one service might 
+be developed in Java or .NET, while another uses Node.js.
+Backend implementations can also vary for a single service provider. A service 
+provider might have legacy services implemented using one architecture, and 
+new services implemented using a completely different architecture.
+●
+API Gateway enables you to provide secure access to your backend services 
+through a well-deﬁned REST API that is consistent across all of your services, 
+regardless of the service implementation. 
+●
+Clients consume your REST APIS to implement standalone apps for a mobile 
+device or tablet, through apps running in a browser, or through any other type 
+of app that can make a request to an HTTP endpoint.
+
+--- Page 40 ---
+Specific focus on business problems, like rate limiting, 
+quotas, and analytics
+Many Apigee API Management users provide a software 
+service to other companies
+Backend services for Apigee API Management don't need 
+Apigee API 
+Management
+Apigee API Management.
+●
+Unlike Cloud Endpoints, Apigee API Management has a speciﬁc focus on 
+business problems, like rate limiting, quotas, and analytics.
+●
+In fact, many Apigee API Management users provide a software service to 
+other companies. 
+●
+Backend services for Apigee API Management don't have to be in Google 
+Cloud, and as a result, engineers also often use it to take apart legacy 
+applications. So, instead of replacing a large, important application in one 
+move, they can use Apigee API Management to peel off its services 
+individually instead. This allows them to stand up microservices to implement 
+each in turn until the legacy application can ﬁnally be retired.
+
+--- Page 41 ---
+A managed compute platform that can run stateless containers
+Serverless, removing the need for infrastructure management
+Built on Knative, an open API and runtime environment built on 
+Kubernetes
+Can automatically scale up and down from zero almost 
+instantaneously, charging only for the resources used
+Cloud Run
+The ﬁnal application platform we’ll explore in this section of the course is Cloud Run, 
+●
+A managed compute platform that lets you run stateless containers via web 
+requests or Pub/Sub events. 
+●
+Cloud Run is serverless. That means it removes all infrastructure management 
+tasks so you can focus on developing applications.
+●
+It’s built on Knative, an open API and runtime environment built on Kubernetes 
+that gives you freedom to move your workloads across different environments 
+Kubernetes Engine, or anywhere Knative runs.
+●
+Cloud Run is fast. It can automatically scale up and down from zero almost 
+instantaneously, and it charges you only for the resources you use, calculated 
+down to the nearest 100 milliseconds, so you‘ll never pay for your 
+over-provisioned resources.
+
+--- Page 42 ---
+Container image
+Application
+Source code
+Web app
+Write your code
+Build and package
+Artifact 
+Registry
+Deploy to Cloud Run
+The Cloud Run developer workﬂow is a straightforward three-step process:
+●
+First, you write your application using your favorite programming language. 
+This application should start a server that listens for web requests.
+●
+Second, you build and package your application into a container image. 
+●
+Third, the container image is pushed to Artifact Registry, where Cloud Run will 
+deploy it. Note that Cloud Run can only deploy images that are stored in 
+Artifact Registry. You can build, push and deploy your own code from your 
+local source
+
+--- Page 43 ---
+Source code
+Web app
+Write your code
+Build and package
+Deploy to Cloud Run
+Container image
+Application
+Artifact 
+Registry
+if you have the required permissions. You can also deploy an image
+
+--- Page 44 ---
+Source code
+Web app
+Write your code
+Build and package
+Deploy to Cloud Run
+Container image
+Application
+Artifact 
+Registry
+that already exists in Artifact Registry.
+
+--- Page 45 ---
+Source code
+Web app
+Write your code
+Build and package
+Deploy to Cloud Run
+Container image
+Application
+Artifact 
+Registry
+Once you’ve deployed your container image, you’ll get a unique HTTPS URL back.
+
+--- Page 46 ---
+Cloud Run then starts your container on 
+demand to handle requests, and ensures 
+that all incoming requests are handled by 
+dynamically adding and removing containers
+Cloud Run then starts your container on demand to handle requests, and ensures that 
+all incoming requests are handled by dynamically adding and removing containers.
+
+--- Page 47 ---
+Building app
+Focus
+Serverless
+Because Cloud Run is serverless, it means that you, as a developer, can focus on 
+building your application and not on building and maintaining the infrastructure that 
+powers it.
+
+--- Page 48 ---
+Transparency
+Flexibility
+Container-based workflow
+For some use cases, a container-based workﬂow is great, because it gives you a great 
+amount of transparency and ﬂexibility.
+
+--- Page 49 ---
+Container image
+If you build the container image you have the power to decide exactly what ﬁle ends 
+up in your container image, and how it gets there.
+
+--- Page 50 ---
+However, building an application is hard enough already, let alone having to think 
+about containerization and the responsibilities that come with that.
+
+--- Page 51 ---
+Container image
+Source code
+HTTPS
+endpoint
+Sometimes, you’re just looking for a way to turn source code into an HTTPS endpoint, 
+and you want your vendor to make sure your container image is secure, 
+well-conﬁgured, and  built in a consistent way.
+
+--- Page 52 ---
+With Cloud Run you can use a container-based 
+workflow as well as a source-based workflow 
+With Cloud Run, you can do both. You can use a container-based workﬂow, as well as 
+a source-based workﬂow.
+
+--- Page 53 ---
+Write your code
+Deploy to Cloud Run
+Web app
+Source code
+Container image
+If you use the source-based approach, you’ll deploy your source code, instead of a 
+container image. Cloud Run then builds your source and packages the application into 
+a container image for you.
+
+--- Page 54 ---
+Write your code
+Deploy to Cloud Run
+Web app
+Buildpacks
+Source code
+Container image
+Cloud Run does this using Buildpacks - an open source project.
+
+--- Page 55 ---
+Cloud Run
+Cloud Run handles HTTPS serving for you. 
+That means you only have to worry about handling web requests, and you can let 
+Cloud Run take care of adding the encryption.
+
+--- Page 56 ---
+Cloud Run Proxy
+Cloud Run
+Container
+HTTPS
+HTTP
+Client
+https:// ***.run.app
+https://your.domain
+By default, your application is exposed on a unique subdomain of the global run.app 
+domain. You can also use your own, custom domain.
+Cloud Run manages everything else: 
+●
+Generating a valid SSL certiﬁcate 
+●
+Conﬁguring SSL termination correctly with secure settings
+●
+And handling incoming requests, decrypting them, and forwarding them to 
+your application
+
+--- Page 57 ---
+Billable
+Handling requests
+Container lifespan
+Shutdown
+Startup
+Billable
+Billable
+The pricing model on Cloud Run is unique; as you only pay for the system resources 
+you use while a container is handling web requests, with a granularity of 100ms, and 
+when it’s starting or shutting down. 
+You don’t pay for anything if your container doesn’t handle requests. 
+Additionally, there is a small fee for every one million requests you serve.
+
+--- Page 58 ---
+The price of container time increases
+
+--- Page 59 ---
+CPU
+Memory
+with CPU and memory.
+
+--- Page 60 ---
+A container with more vCPU 
+and memory is more expensive
+A container with more vCPU and memory is more expensive.
+
+--- Page 61 ---
+vCPU
+Memory
+Cloud Run
+8GB
+Today, Cloud Run can allocate up to 4 vCPUs and 8 gigabytes of memory.
+
+--- Page 62 ---
+Charge for servers as long as they’re running
+Paying for idle server capacity
+Compute Engine
+Most of the other compute products (such as Compute Engine), charge for servers as 
+long as they’re running, even if you’re not using them. 
+That means you’re often paying for idle server capacity.
+
+--- Page 63 ---
+Source code
+System packages
+Library dependencies
+Runtime
+Compiled for Linux 64-bit
+Binaries
+You can use Cloud Run to run any binary, as long as it’s compiled for Linux sixty-four 
+bit.
+
+--- Page 64 ---
+Java
+Python
+Node.js
+PHP
+Go
+C++
+Web app
+Acceptable programming languages:
+Now, this means you can use Cloud Run to run web applications written using popular 
+languages, such as: 
+●
+Java
+●
+Python
+●
+Node.js
+●
+PHP
+●
+Go
+●
+C++
+
+--- Page 65 ---
+Cobol
+Haskell
+Perl
+Web request
+Acceptable programming languages:
+Web app
+And you can also run code written in less popular languages: 
+●
+Cobol
+●
+Haskell
+●
+Perl
+As long as your app handles web requests, you’re good to go.
